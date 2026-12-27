@@ -1,4725 +1,4709 @@
 {
-  "as_of": "2026-12-26T17:56:35.475099+00:00",
-  "macro": 0.257522,
-  "macro_articles": 106,
-  "mean_score": 0.287163,
+  "as_of": "2026-12-27T18:22:36.854994+00:00",
+  "macro": 0.266758,
+  "macro_articles": 100,
+  "mean_score": 0.288732,
   "sources": {
-    "cnbc-business": 46,
+    "cnbc-business": 42,
     "cnbc-earnings": 10,
     "cnbc-economy": 13,
     "cnbc-finance": 7,
     "cnbc-markets": 11,
     "cnbc-tech": 21,
-    "mw-bulletins": 19,
-    "mw-markets": 72,
-    "mw-top": 18,
-    "yahoo": 5339
+    "mw-bulletins": 17,
+    "mw-markets": 70,
+    "mw-top": 14,
+    "yahoo": 5270
   },
   "symbols": {
     "A": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Agilent (A) Up 0.4% Since Last Earnings Report: Can It Continue?",
-      "weight": 0.234715
+      "weight": 0.164932
     },
     "AA": {
       "articles": 1,
       "raw_score": -1.0,
-      "relative": -0.537163,
+      "relative": -0.538732,
       "score": -0.25,
       "top_headline": "Wells Fargo pokes holes in copper bull case, cuts ratings on major miners",
-      "weight": 0.010134
+      "weight": 0.007121
     },
     "AAPL": {
-      "articles": 25,
-      "raw_score": 0.52847,
-      "relative": 0.184685,
-      "score": 0.471848,
-      "top_headline": "SCHD Doesn\u2019t Own Apple or Nvidia. Fidelity\u2019s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-      "weight": 2.550902
+      "articles": 26,
+      "raw_score": 0.582535,
+      "relative": 0.233541,
+      "score": 0.522273,
+      "top_headline": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
+      "weight": 3.073488
     },
     "ABBV": {
-      "articles": 13,
-      "raw_score": -0.034166,
-      "relative": -0.314923,
-      "score": -0.02776,
-      "top_headline": "5 Big Pharma Stocks Poised to Sustain Their Momentum in 2027",
-      "weight": 1.071666
+      "articles": 15,
+      "raw_score": 0.441112,
+      "relative": 0.078861,
+      "score": 0.367593,
+      "top_headline": "Here\u2019s How Many AbbVie Shares You\u2019d Need to Own to Collect $10,000 in Yearly Dividends",
+      "weight": 1.393444
     },
     "ABNB": {
       "articles": 13,
       "raw_score": 0.778956,
-      "relative": 0.345738,
+      "relative": 0.344169,
       "score": 0.632901,
       "top_headline": "Citi bets on AI-driven growth in naming top internet stock picks for 2027",
-      "weight": 1.198036
+      "weight": 0.841851
     },
     "ABT": {
-      "articles": 14,
-      "raw_score": -0.10336,
-      "relative": -0.372283,
-      "score": -0.08512,
+      "articles": 13,
+      "raw_score": -0.110399,
+      "relative": -0.378431,
+      "score": -0.089699,
       "top_headline": "What Does Abbott Laboratories (ABT) Recall Mean After Its Centrifuge Fire Risk?",
-      "weight": 1.190238
+      "weight": 0.831069
     },
     "ACN": {
       "articles": 5,
       "raw_score": 0.472087,
-      "relative": 0.007891,
+      "relative": 0.006322,
       "score": 0.295054,
       "top_headline": "Earnings Hold Firm Could Be A Game Changer For Accenture (ACN)",
-      "weight": 0.372943
+      "weight": 0.262064
     },
     "ADBE": {
-      "articles": 16,
-      "raw_score": 0.426086,
-      "relative": 0.071646,
-      "score": 0.358809,
-      "top_headline": "ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why",
-      "weight": 0.780044
+      "articles": 14,
+      "raw_score": 0.630332,
+      "relative": 0.230365,
+      "score": 0.519097,
+      "top_headline": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?",
+      "weight": 0.85098
     },
     "ADI": {
       "articles": 3,
       "raw_score": 0.672559,
-      "relative": 0.049116,
+      "relative": 0.047547,
       "score": 0.33628,
       "top_headline": "Analog Devices (ADI) Up 8.9% Since Last Earnings Report: Can It Continue?",
-      "weight": 0.44903
+      "weight": 0.315529
     },
     "ADM": {
-      "articles": 4,
-      "raw_score": 0.35952,
-      "relative": -0.081723,
-      "score": 0.20544,
-      "top_headline": "Archer-Daniels-Midland or Bright Horizon Energy: Only One Gets My Dividend Dollars for the Next 20 Years",
-      "weight": 0.345918
+      "articles": 8,
+      "raw_score": 0.560167,
+      "relative": 0.118662,
+      "score": 0.407394,
+      "top_headline": "Does Archer-Daniels-Midland (ADM) Still Look Cheap After Its Dividend Raise?",
+      "weight": 3.147664
     },
     "ADP": {
       "articles": 2,
       "raw_score": 0.887617,
-      "relative": 0.067884,
+      "relative": 0.066315,
       "score": 0.355047,
       "top_headline": "ADP (ADP) Stock May Be 9% Undervalued On Global Hiring Expansion",
-      "weight": 0.601321
+      "weight": 0.422544
     },
     "ADSK": {
       "articles": 7,
       "raw_score": 0.12709,
-      "relative": -0.1982,
+      "relative": -0.199769,
       "score": 0.088963,
       "top_headline": "Top Robotics Stocks to Add to Your Portfolio for 2027",
-      "weight": 0.65755
+      "weight": 0.462055
     },
     "AEE": {
       "articles": 3,
       "raw_score": 0.78083,
-      "relative": 0.103252,
+      "relative": 0.101683,
       "score": 0.390415,
       "top_headline": "3 Renewable Energy Stocks for 2027 With Profitable Growth to Research",
-      "weight": 0.220142
+      "weight": 0.154692
     },
     "AEHR": {
       "articles": 1,
       "raw_score": 0.789474,
-      "relative": -0.089795,
+      "relative": -0.091364,
       "score": 0.197368,
       "top_headline": "Does Aehr Test Systems (AEHR) Trade At A Premium After Raised Sales Guidance?",
-      "weight": 0.028946
+      "weight": 0.02034
     },
     "AEM": {
       "articles": 2,
       "raw_score": 0.387746,
-      "relative": -0.132065,
+      "relative": -0.133634,
       "score": 0.155098,
       "top_headline": "Newmont vs. Agnico Eagle: Which Gold Mining Stock is Shining Brighter?",
-      "weight": 0.164993
+      "weight": 0.115939
     },
     "AEP": {
       "articles": 6,
       "raw_score": 0.985372,
-      "relative": 0.369752,
+      "relative": 0.368183,
       "score": 0.656915,
       "top_headline": "American Electric Power (AEP) Stock Looks Pricey Against Its Dividend Value",
-      "weight": 0.665381
+      "weight": 0.467558
     },
     "AFL": {
       "articles": 3,
       "raw_score": 0.190176,
-      "relative": -0.192075,
+      "relative": -0.193644,
       "score": 0.095088,
       "top_headline": "Aflac (AFL) Stock May Be 35% Undervalued After CFO Change",
-      "weight": 0.213598
+      "weight": 0.150093
     },
     "AFRM": {
       "articles": 6,
       "raw_score": 0.960173,
-      "relative": 0.352952,
+      "relative": 0.351383,
       "score": 0.640115,
       "top_headline": "Wall Street Bulls Look Optimistic About Affirm Holdings (AFRM): Should You Buy?",
-      "weight": 0.243239
+      "weight": 0.170922
     },
     "AG": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "AG Set to Become a Leading Silver Producer With EXK Buyout Deal",
-      "weight": 0.01383
+      "weight": 0.009719
     },
     "AGI": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Alamos Gold Inc. (TSX:AGI) Announces Normal Course Issuer Bid",
-      "weight": 0.038195
+      "weight": 0.026839
     },
     "AIG": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "AIG's Earnings Call: The Good, the Bad, and the Unknown",
-      "weight": 0.359262
+      "weight": 0.252451
     },
     "AJG": {
       "articles": 2,
       "raw_score": 0.41189,
-      "relative": -0.122407,
+      "relative": -0.123976,
       "score": 0.164756,
       "top_headline": "Gallagher's Gorst & Compass Deal Expands Wholesale Insurance Business",
-      "weight": 0.03348
+      "weight": 0.023526
     },
     "AKAM": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Akamai Technologies Eyes Up to $1.3 Billion in 2027 Cloud Revenue as AI Demand Grows",
-      "weight": 0.012272
+      "weight": 0.008623
     },
     "ALAB": {
       "articles": 5,
       "raw_score": 0.772866,
-      "relative": 0.195878,
+      "relative": 0.194309,
       "score": 0.483041,
       "top_headline": "ALAB's Strong AI Push Fuels Revenue Growth: Can it Beat MRVL & CRDO?",
-      "weight": 0.622788
+      "weight": 0.437628
     },
     "ALB": {
       "articles": 5,
       "raw_score": -0.085598,
-      "relative": -0.340662,
+      "relative": -0.342231,
       "score": -0.053499,
       "top_headline": "What Do New Battery Export Curbs Mean For Albemarle (ALB)?",
-      "weight": 0.901309
+      "weight": 0.633343
     },
     "ALL": {
       "articles": 5,
       "raw_score": -0.054374,
-      "relative": -0.321147,
+      "relative": -0.322716,
       "score": -0.033984,
       "top_headline": "Market Chatter: Allstate Faced Cyberattack After Cutting Hundreds of Technology Jobs",
-      "weight": 0.210931
+      "weight": 0.14822
     },
     "ALNY": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "4 Profitable Biotech Stocks Worth Watching as 2027 Approaches",
-      "weight": 0.010305
+      "weight": 0.007241
     },
     "AMAT": {
-      "articles": 14,
-      "raw_score": -0.070257,
-      "relative": -0.345022,
-      "score": -0.057859,
+      "articles": 16,
+      "raw_score": -0.08235,
+      "relative": -0.35808,
+      "score": -0.069348,
       "top_headline": "Trump Won\u2019t Veto Congress\u2019s AI Chip Bill. Now China Is Warning of Economic \u201cChaos.\u201d",
-      "weight": 2.869434
+      "weight": 2.698741
     },
     "AMCR": {
       "articles": 4,
       "raw_score": -0.021584,
-      "relative": -0.299497,
+      "relative": -0.301066,
       "score": -0.012334,
       "top_headline": "Amcor (AMCR) Could Be 17% Undervalued On Lowered Earnings Outlook",
-      "weight": 0.239645
+      "weight": 0.168397
     },
     "AMD": {
-      "articles": 15,
-      "raw_score": 0.447999,
-      "relative": 0.08617,
-      "score": 0.373333,
+      "articles": 14,
+      "raw_score": 0.414478,
+      "relative": 0.052603,
+      "score": 0.341335,
       "top_headline": "Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It?",
-      "weight": 1.979941
+      "weight": 2.942582
     },
     "AMGN": {
       "articles": 12,
       "raw_score": 0.992978,
-      "relative": 0.507219,
+      "relative": 0.50565,
       "score": 0.794382,
       "top_headline": "5 Big Pharma Stocks Poised to Sustain Their Momentum in 2027",
-      "weight": 0.88049
+      "weight": 0.618713
     },
     "AMKR": {
       "articles": 4,
       "raw_score": 0.552611,
-      "relative": 0.028614,
+      "relative": 0.027045,
       "score": 0.315778,
       "top_headline": "Here\u2019s Why the Fund Exited Amkor Technology (AMKR) in Q3",
-      "weight": 0.40076
+      "weight": 0.281611
     },
     "AMP": {
       "articles": 2,
       "raw_score": 0.904738,
-      "relative": 0.074732,
+      "relative": 0.073163,
       "score": 0.361895,
       "top_headline": "Ameriprise Financial (AMP) Stock Could Be A Bargain On Earnings Power",
-      "weight": 0.04737
+      "weight": 0.033287
     },
     "AMT": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "American Tower Stock Is Up 10 Days in a Row, Tying Its Longest Streak Ever",
-      "weight": 0.238934
+      "weight": 0.167897
     },
     "AMZN": {
       "articles": 60,
-      "raw_score": 0.408999,
-      "relative": 0.10236,
-      "score": 0.389523,
-      "top_headline": "Top Research Reports for Amazon, Texas Instruments & CrowdStrike",
-      "weight": 5.049974
+      "raw_score": 0.477667,
+      "relative": 0.166189,
+      "score": 0.454921,
+      "top_headline": "AWS Is Growing 39% and Amazon Is Up 21.1% in 2026. Free Cash Flow Is Going the Other Way",
+      "weight": 4.976713
     },
     "ANET": {
       "articles": 4,
       "raw_score": 0.959604,
-      "relative": 0.261182,
+      "relative": 0.259613,
       "score": 0.548345,
       "top_headline": "Arista Networks (ANET) Just Gave Investors Something To Think About",
-      "weight": 0.756317
+      "weight": 0.531458
     },
     "AOS": {
       "articles": 1,
       "raw_score": -0.285714,
-      "relative": -0.358592,
+      "relative": -0.360161,
       "score": -0.071429,
       "top_headline": "Is A. O. Smith (AOS) Worth More Than Its Cash Flow Suggests?",
-      "weight": 0.033211
+      "weight": 0.023337
     },
     "APA": {
-      "articles": 6,
-      "raw_score": 0.931893,
-      "relative": 0.334099,
-      "score": 0.621262,
+      "articles": 4,
+      "raw_score": 0.946383,
+      "relative": 0.252058,
+      "score": 0.54079,
       "top_headline": "APA Corporation Stock: Is APA Outperforming the Energy Sector?",
-      "weight": 0.204462
+      "weight": 0.13583
     },
     "APD": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Air Products and Chemicals (APD) is a Top Dividend Stock Right Now: Should You Buy?",
-      "weight": 0.238033
+      "weight": 0.167264
     },
     "APH": {
       "articles": 4,
       "raw_score": 0.965738,
-      "relative": 0.264687,
+      "relative": 0.263118,
       "score": 0.55185,
       "top_headline": "How Much Upside is Left in Amphenol (APH)? Wall Street Analysts Think 37.06%",
-      "weight": 0.458854
+      "weight": 0.322433
     },
     "APO": {
-      "articles": 4,
-      "raw_score": 0.837468,
-      "relative": 0.19139,
-      "score": 0.478553,
+      "articles": 3,
+      "raw_score": 0.892555,
+      "relative": 0.157545,
+      "score": 0.446277,
       "top_headline": "Apollo Keeps 5% Withdrawal Cap in Place as Redemption Requests Top 13%",
-      "weight": 0.222776
+      "weight": 0.151986
     },
     "APP": {
-      "articles": 6,
-      "raw_score": 0.107003,
-      "relative": -0.215828,
-      "score": 0.071335,
+      "articles": 5,
+      "raw_score": 0.101622,
+      "relative": -0.225218,
+      "score": 0.063514,
       "top_headline": "AppLovin (APP) Outpaces Stock Market Gains: What You Should Know",
-      "weight": 0.654657
+      "weight": 0.457267
     },
     "APTV": {
       "articles": 1,
       "raw_score": -1.0,
-      "relative": -0.537163,
+      "relative": -0.538732,
       "score": -0.25,
       "top_headline": "Aptiv PLC (APTV) Falls More Steeply Than Broader Market: What Investors Need to Know",
-      "weight": 0.044075
+      "weight": 0.030971
     },
     "AR": {
       "articles": 1,
       "raw_score": 0.0,
-      "relative": -0.287163,
+      "relative": -0.288732,
       "score": 0.0,
       "top_headline": "3 Natural Gas Stocks for 2027 as LNG Export Capacity Expands Further",
-      "weight": 0.110633
+      "weight": 0.077741
     },
     "ARES": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
-      "weight": 0.157873
+      "weight": 0.110936
     },
     "ARM": {
       "articles": 6,
       "raw_score": 0.711638,
-      "relative": 0.187263,
+      "relative": 0.185694,
       "score": 0.474426,
       "top_headline": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
-      "weight": 0.677586
+      "weight": 0.476134
     },
     "ARWR": {
-      "articles": 3,
-      "raw_score": -0.071995,
-      "relative": -0.323161,
-      "score": -0.035997,
+      "articles": 2,
+      "raw_score": 0.01835,
+      "relative": -0.281392,
+      "score": 0.00734,
       "top_headline": "ARWR: ARO-ALK7 Demonstrates Promising Incremental Weight Loss and Improved Body Composition",
-      "weight": 0.029892
+      "weight": 0.019142
     },
     "ASML": {
       "articles": 11,
       "raw_score": -0.014542,
-      "relative": -0.298589,
+      "relative": -0.300158,
       "score": -0.011426,
       "top_headline": "Trump Won\u2019t Veto Congress\u2019s AI Chip Bill. Now China Is Warning of Economic \u201cChaos.\u201d",
-      "weight": 1.617762
+      "weight": 1.136788
     },
     "ASTS": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "SpaceX\u2019s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains \u2013 SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide",
-      "weight": 0.141593
+      "weight": 0.099496
     },
     "ATI": {
-      "articles": 4,
+      "articles": 5,
       "raw_score": 1.0,
-      "relative": 0.284265,
-      "score": 0.571429,
-      "top_headline": "ATI vs. HWM: Which Aerospace & Defense Stock Holds the Edge?",
-      "weight": 0.378109
+      "relative": 0.336268,
+      "score": 0.625,
+      "top_headline": "Is It Too Late to Buy the Best-Performing Industrial Stock of 2026?",
+      "weight": 0.416352
     },
     "ATO": {
       "articles": 5,
       "raw_score": 0.435238,
-      "relative": -0.01514,
+      "relative": -0.016708,
       "score": 0.272024,
       "top_headline": "Atmos Energy (ATO) Stock Trades At A Premium To Its Dividend Value",
-      "weight": 0.112148
+      "weight": 0.078805
     },
     "AU": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "New Strong Sell Stocks for December 15th",
-      "weight": 0.006325
+      "weight": 0.004445
     },
     "AVAV": {
-      "articles": 6,
-      "raw_score": 0.521618,
-      "relative": 0.060582,
-      "score": 0.347746,
+      "articles": 5,
+      "raw_score": 0.522538,
+      "relative": 0.037854,
+      "score": 0.326586,
       "top_headline": "AeroVironment (AVAV) Stock Looks Reasonably Priced On Future Cash Flow",
-      "weight": 0.539967
+      "weight": 0.374298
     },
     "AVGO": {
-      "articles": 32,
-      "raw_score": 0.787535,
-      "relative": 0.432869,
-      "score": 0.720032,
+      "articles": 29,
+      "raw_score": 0.713905,
+      "relative": 0.358244,
+      "score": 0.646976,
       "top_headline": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
-      "weight": 3.288908
+      "weight": 3.385553
     },
     "AVY": {
       "articles": 1,
       "raw_score": -0.333333,
-      "relative": -0.370496,
+      "relative": -0.372065,
       "score": -0.083333,
       "top_headline": "Avery Dennison (AVY) Stock May Be Reasonable As Cash Flow Holds Up",
-      "weight": 0.074905
+      "weight": 0.052635
     },
     "AWK": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "1 \u2018Picks-and-Shovels\u2019 Play on AI Data Centers That Yields 2.3%",
-      "weight": 0.007782
+      "weight": 0.005468
     },
     "AXON": {
       "articles": 7,
       "raw_score": 0.707063,
-      "relative": 0.207781,
+      "relative": 0.206212,
       "score": 0.494944,
       "top_headline": "Why AXON Stock (AXON) Remains One of My Top Stock Picks for 2027",
-      "weight": 0.659365
+      "weight": 0.463331
     },
     "AXP": {
       "articles": 9,
       "raw_score": 0.151248,
-      "relative": -0.173727,
+      "relative": -0.175296,
       "score": 0.113436,
       "top_headline": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-      "weight": 0.636876
+      "weight": 0.447528
     },
     "AXSM": {
       "articles": 3,
       "raw_score": -0.116056,
-      "relative": -0.345191,
+      "relative": -0.34676,
       "score": -0.058028,
       "top_headline": "Does Axsome Therapeutics (AXSM) Trade At A Discount To Sales?",
-      "weight": 0.047025
+      "weight": 0.033044
     },
     "AZN": {
       "articles": 14,
       "raw_score": 0.759123,
-      "relative": 0.337997,
+      "relative": 0.336428,
       "score": 0.62516,
       "top_headline": "AstraZeneca\u2019s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
-      "weight": 1.873401
+      "weight": 1.316424
     },
     "AZO": {
       "articles": 4,
       "raw_score": 0.544164,
-      "relative": 0.023788,
+      "relative": 0.022219,
       "score": 0.310951,
       "top_headline": "AutoZone (AZO) Stock Looks Fairly Priced On Fresh Buyback News",
-      "weight": 0.949057
+      "weight": 0.666895
     },
     "BA": {
       "articles": 27,
       "raw_score": 0.409681,
-      "relative": 0.08155,
+      "relative": 0.079981,
       "score": 0.368713,
       "top_headline": "UPS (UPS) Stock Could Be Undervalued After Cash Flow Rebound",
-      "weight": 2.872154
+      "weight": 2.018239
     },
     "BABA": {
       "articles": 5,
-      "raw_score": 0.314019,
-      "relative": -0.090901,
-      "score": 0.196262,
-      "top_headline": "Brokers Suggest Investing in Alibaba (BABA): Read This Before Placing a Bet",
-      "weight": 0.223084
+      "raw_score": 0.648137,
+      "relative": 0.116354,
+      "score": 0.405086,
+      "top_headline": "Alibaba (BABA) Keeps Making News. Can It Cover the AI Bill?",
+      "weight": 0.2746
     },
     "BAC": {
-      "articles": 41,
-      "raw_score": 0.332011,
-      "relative": 0.022211,
-      "score": 0.309374,
-      "top_headline": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds",
-      "weight": 2.885727
+      "articles": 39,
+      "raw_score": 0.466531,
+      "relative": 0.144475,
+      "score": 0.433207,
+      "top_headline": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+      "weight": 2.509003
     },
     "BAX": {
       "articles": 1,
       "raw_score": 0.765957,
-      "relative": -0.095674,
+      "relative": -0.097243,
       "score": 0.191489,
       "top_headline": "Baxter Stock Climbs 37.5% Year to Date: What's Driving the Rally?",
-      "weight": 0.335272
+      "weight": 0.235593
     },
     "BBY": {
       "articles": 7,
       "raw_score": 0.692291,
-      "relative": 0.197441,
+      "relative": 0.195872,
       "score": 0.484604,
       "top_headline": "Best Buy (BBY) Stock May Be 32% Below Fair Value",
-      "weight": 0.95566
+      "weight": 0.671535
     },
     "BDX": {
       "articles": 3,
       "raw_score": 0.938279,
-      "relative": 0.181976,
+      "relative": 0.180407,
       "score": 0.46914,
       "top_headline": "BD Deepens WuXi Biologics Partnership to Advance Drug Delivery",
-      "weight": 0.309297
+      "weight": 0.217341
     },
     "BE": {
       "articles": 3,
       "raw_score": 0.987894,
-      "relative": 0.206784,
+      "relative": 0.205215,
       "score": 0.493947,
       "top_headline": "Bloom Energy (BE) Stock Could Trade At A Discount To Fair Value",
-      "weight": 0.276587
+      "weight": 0.194355
     },
     "BEN": {
       "articles": 3,
       "raw_score": 0.96378,
-      "relative": 0.194727,
+      "relative": 0.193158,
       "score": 0.48189,
       "top_headline": "Franklin Templeton (BEN) Could Be 16% Undervalued As Dividend Rises 3%",
-      "weight": 0.117787
+      "weight": 0.082768
     },
     "BHP": {
       "articles": 6,
       "raw_score": -0.472991,
-      "relative": -0.602491,
+      "relative": -0.60406,
       "score": -0.315327,
       "top_headline": "This High-Yield Stock Could Lower Its Dividends in 2027. You Should Still Buy It.",
-      "weight": 0.183297
+      "weight": 0.128801
     },
     "BIDU": {
       "articles": 2,
       "raw_score": 0.819666,
-      "relative": 0.040703,
+      "relative": 0.039134,
       "score": 0.327866,
       "top_headline": "Wall Street Analysts Think Baidu Inc. (BIDU) Is a Good Investment: Is It?",
-      "weight": 0.121482
+      "weight": 0.085364
     },
     "BIIB": {
       "articles": 5,
       "raw_score": 1.0,
-      "relative": 0.337837,
+      "relative": 0.336268,
       "score": 0.625,
       "top_headline": "5 Big Pharma Stocks Poised to Sustain Their Momentum in 2027",
-      "weight": 0.727369
+      "weight": 0.511116
     },
     "BKNG": {
-      "articles": 8,
-      "raw_score": 0.347625,
-      "relative": -0.034345,
-      "score": 0.252818,
-      "top_headline": "Booking Holdings (BKNG) Outpaces Stock Market Gains: What You Should Know",
-      "weight": 0.333445
+      "articles": 10,
+      "raw_score": 0.76864,
+      "relative": 0.302529,
+      "score": 0.591261,
+      "top_headline": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?",
+      "weight": 0.660689
     },
     "BKR": {
-      "articles": 5,
-      "raw_score": 0.793659,
-      "relative": 0.208874,
-      "score": 0.496037,
+      "articles": 4,
+      "raw_score": 0.874677,
+      "relative": 0.211083,
+      "score": 0.499815,
       "top_headline": "Baker Hughes Wins Major Long-Term Deal for Rio Grande LNG Services",
-      "weight": 0.1184
+      "weight": 0.076163
     },
     "BLDR": {
       "articles": 2,
       "raw_score": 0.850072,
-      "relative": 0.052866,
+      "relative": 0.051297,
       "score": 0.340029,
       "top_headline": "Rising Mortgage Rates and Soft Homebuilding Sentiment Weighed on Builders FirstSource (BLDR)",
-      "weight": 0.057661
+      "weight": 0.040518
     },
     "BLK": {
-      "articles": 10,
-      "raw_score": -0.482502,
-      "relative": -0.658318,
-      "score": -0.371155,
+      "articles": 9,
+      "raw_score": -0.48095,
+      "relative": -0.649444,
+      "score": -0.360712,
       "top_headline": "Bitcoin\u2019s Biggest Crashes Ranked \u2014 How Long Did BTC Take to Recover?",
-      "weight": 1.127101
+      "weight": 0.789636
     },
     "BMNR": {
       "articles": 3,
       "raw_score": -0.410293,
-      "relative": -0.49231,
+      "relative": -0.493878,
       "score": -0.205146,
       "top_headline": "Bitmine Immersion Technologies (BMNR) Stock May Be A Bargain Following Pay Package News",
-      "weight": 0.3105
+      "weight": 0.218186
     },
     "BMY": {
       "articles": 13,
       "raw_score": 0.395613,
-      "relative": 0.034273,
+      "relative": 0.032704,
       "score": 0.321436,
       "top_headline": "Bristol Myers Squibb (BMY) Wins FDA Approval For First Augtyro Companion Diagnostic",
-      "weight": 1.306178
+      "weight": 0.917841
     },
     "BN": {
       "articles": 3,
       "raw_score": 0.896556,
-      "relative": 0.161115,
+      "relative": 0.159546,
       "score": 0.448278,
       "top_headline": "Brookfield (TSX:BN) Stock Looks Cheap on Earnings Even After a 72% Run",
-      "weight": 0.38674
+      "weight": 0.271759
     },
     "BR": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Broadridge Financial Solutions (BR) Expands Onchain Proxy Voting And 24 7 Settlement",
-      "weight": 0.017084
+      "weight": 0.012005
     },
     "BRK-B": {
-      "articles": 27,
-      "raw_score": 0.244922,
-      "relative": -0.066734,
-      "score": 0.220429,
-      "top_headline": "Does Greg Abel Know Something Wall Street Doesn\u2019t? Berkshire Hathaway\u2019s Buying a Stock Just 13% of Analysts Rate a Buy.",
-      "weight": 1.472444
+      "articles": 26,
+      "raw_score": 0.095426,
+      "relative": -0.203178,
+      "score": 0.085554,
+      "top_headline": "Greg Abel\u2019s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+      "weight": 1.769616
     },
     "BRO": {
       "articles": 1,
       "raw_score": 0.333333,
-      "relative": -0.20383,
+      "relative": -0.205399,
       "score": 0.083333,
       "top_headline": "Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook",
-      "weight": 0.155681
+      "weight": 0.109396
     },
     "BSX": {
       "articles": 2,
       "raw_score": -0.190564,
-      "relative": -0.363389,
+      "relative": -0.364958,
       "score": -0.076225,
       "top_headline": "Can Boston Scientific (BSX) Trade At A Discount After Recall News?",
-      "weight": 0.604802
+      "weight": 0.424989
     },
     "BURL": {
       "articles": 2,
       "raw_score": 0.805399,
-      "relative": 0.034997,
+      "relative": 0.033428,
       "score": 0.32216,
       "top_headline": "TJX vs. BURL: Which Discount Retail Stock Has More Upside Potential?",
-      "weight": 0.794983
+      "weight": 0.558628
     },
     "BWXT": {
       "articles": 2,
       "raw_score": 0.965422,
-      "relative": 0.099006,
+      "relative": 0.097437,
       "score": 0.386169,
       "top_headline": "Can BWXT's TRISO Expansion Scale Its Advanced Nuclear Fuel Business?",
-      "weight": 0.489838
+      "weight": 0.344205
     },
     "BX": {
       "articles": 6,
       "raw_score": 0.574181,
-      "relative": 0.095624,
+      "relative": 0.094055,
       "score": 0.382787,
       "top_headline": "Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once",
-      "weight": 0.566862
+      "weight": 0.398329
     },
     "BXP": {
       "articles": 2,
       "raw_score": -0.091371,
-      "relative": -0.323711,
+      "relative": -0.32528,
       "score": -0.036548,
       "top_headline": "Is BXP (BXP) Stock Reasonable Based On Future Cash Flow?",
-      "weight": 0.677961
+      "weight": 0.476398
     },
     "C": {
-      "articles": 11,
-      "raw_score": 0.619645,
-      "relative": 0.199701,
-      "score": 0.486864,
+      "articles": 9,
+      "raw_score": 0.628092,
+      "relative": 0.182337,
+      "score": 0.471069,
       "top_headline": "Could Citigroup Actually Climb 17%? Or Is Jefferies Totally Wrong?",
-      "weight": 0.522821
+      "weight": 0.357845
     },
     "CAG": {
       "articles": 4,
       "raw_score": 0.041766,
-      "relative": -0.263297,
+      "relative": -0.264866,
       "score": 0.023866,
       "top_headline": "Conagra Brands (CAG) Reorganizes Into Three Business Units",
-      "weight": 0.056186
+      "weight": 0.039482
     },
     "CAH": {
       "articles": 8,
       "raw_score": 0.767489,
-      "relative": 0.271011,
+      "relative": 0.269442,
       "score": 0.558174,
       "top_headline": "CAH's Nuclear Business Gains Momentum: Can Theranostics Drive Growth?",
-      "weight": 1.503946
+      "weight": 1.056811
     },
     "CARR": {
-      "articles": 2,
+      "articles": 1,
       "raw_score": 1.0,
-      "relative": 0.112837,
-      "score": 0.4,
+      "relative": -0.038732,
+      "score": 0.25,
       "top_headline": "Structurally \u201cUnder-Air-Conditioned\u201d World Supports Multi-Year Growth Runway for Carrier Global (CARR)",
-      "weight": 0.008807
+      "weight": 0.00523
     },
     "CAT": {
-      "articles": 22,
-      "raw_score": 0.764239,
-      "relative": 0.385367,
-      "score": 0.67253,
+      "articles": 21,
+      "raw_score": 0.766734,
+      "relative": 0.38216,
+      "score": 0.670892,
       "top_headline": "Should Record Q3 Results Require Action From Caterpillar (CAT) Investors?",
-      "weight": 3.288876
+      "weight": 2.306544
     },
     "CAVA": {
       "articles": 5,
       "raw_score": 0.899407,
-      "relative": 0.274966,
+      "relative": 0.273397,
       "score": 0.562129,
       "top_headline": "CAVA vs. Chipotle Mexican Grill: CAVA Stock Is Growing Fast, but Is Chipotle the Better Buy for 2027?",
-      "weight": 0.183333
+      "weight": 0.128826
     },
     "CB": {
       "articles": 6,
       "raw_score": 0.692038,
-      "relative": 0.174196,
+      "relative": 0.172627,
       "score": 0.461359,
       "top_headline": "CB's Proposed ASSA Deal to Expand Overseas General Insurance Business",
-      "weight": 0.430321
+      "weight": 0.302383
     },
     "CBOE": {
       "articles": 4,
       "raw_score": 1.0,
-      "relative": 0.284265,
+      "relative": 0.282696,
       "score": 0.571429,
       "top_headline": "Cboe Global Markets (CBOE) Stock Looks Fully Valued On 23 Hour Trading Expansion",
-      "weight": 0.171007
+      "weight": 0.120165
     },
     "CBRE": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "How Is CBRE Group\u2019s Stock Performance Compared to Other Real Estate Stocks",
-      "weight": 0.006617
+      "weight": 0.00465
     },
     "CCEP": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "CCEP lines up Coca-Cola bottling takeover in Denmark, Finland",
-      "weight": 0.007018
+      "weight": 0.004931
     },
     "CCI": {
       "articles": 1,
       "raw_score": 0.351351,
-      "relative": -0.199325,
+      "relative": -0.200894,
       "score": 0.087838,
       "top_headline": "Crown Castle (CCI) Stock May Be A Bargain As Cash Flow Holds Up",
-      "weight": 0.190455
+      "weight": 0.133831
     },
     "CCJ": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Is Cameco (CCJ) a Buy as Wall Street Analysts Look Optimistic?",
-      "weight": 0.131398
+      "weight": 0.092332
     },
     "CCL": {
-      "articles": 28,
-      "raw_score": 0.686026,
-      "relative": 0.332473,
-      "score": 0.619637,
+      "articles": 27,
+      "raw_score": 0.685781,
+      "relative": 0.328471,
+      "score": 0.617203,
       "top_headline": "CCL Stock Heads For December Gain: Morningstar Sees \u2018Demand\u2019 Outpacing Capacity Growth, Adds Carnival Investing \u2018Wisely In Brand Assets\u2019",
-      "weight": 3.937725
+      "weight": 2.764848
     },
     "CDNS": {
-      "articles": 11,
-      "raw_score": -0.463033,
-      "relative": -0.650975,
-      "score": -0.363812,
-      "top_headline": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
-      "weight": 1.378672
+      "articles": 14,
+      "raw_score": -0.002465,
+      "relative": -0.290762,
+      "score": -0.00203,
+      "top_headline": "Cadence Design Systems (CDNS) Raised Revenue Guidance As Physical AI Gains Traction",
+      "weight": 2.661346
     },
     "CDW": {
       "articles": 4,
       "raw_score": 0.363364,
-      "relative": -0.079527,
+      "relative": -0.081095,
       "score": 0.207637,
       "top_headline": "Will AI Leadership Shake Up Change CDW (CDW) Stock Narrative",
-      "weight": 0.566907
+      "weight": 0.398361
     },
     "CE": {
       "articles": 3,
       "raw_score": 0.372284,
-      "relative": -0.101021,
+      "relative": -0.10259,
       "score": 0.186142,
       "top_headline": "Citi Makes this Specialty Materials Company its Preferred Pick, Sees 57% Upside",
-      "weight": 0.150864
+      "weight": 0.106011
     },
     "CEG": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "\u201cThe New American Nuclear Renaissance Is Here\u201d: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
-      "weight": 0.067058
+      "weight": 0.047121
     },
     "CELH": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "Why Is Celsius Holdings Stock Rising Today?",
-      "weight": 0.040241
+      "weight": 0.028277
     },
     "CF": {
       "articles": 4,
       "raw_score": 0.949825,
-      "relative": 0.255594,
+      "relative": 0.254025,
       "score": 0.542757,
       "top_headline": "CF Industries Stock Rallies 42% YTD: What's Driving the Upside?",
-      "weight": 0.520459
+      "weight": 0.365722
     },
     "CFG": {
       "articles": 5,
       "raw_score": 0.550051,
-      "relative": 0.056619,
+      "relative": 0.05505,
       "score": 0.343782,
       "top_headline": "Citizens Financial Group (CFG) Stock May Be Below Fair Value On Earnings Strength",
-      "weight": 0.974892
+      "weight": 0.685049
     },
     "CG": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Carlyle Sees Fundraising Momentum: Will It Fuel AUM Growth?",
-      "weight": 0.013098
+      "weight": 0.009204
     },
     "CHD": {
       "articles": 5,
       "raw_score": 1.0,
-      "relative": 0.337837,
+      "relative": 0.336268,
       "score": 0.625,
       "top_headline": "KMB vs. CHD: Which Consumer Staple Stock Offers Better Growth Prospects?",
-      "weight": 0.32134
+      "weight": 0.225803
     },
     "CHRD": {
-      "articles": 4,
-      "raw_score": 0.980631,
-      "relative": 0.273198,
-      "score": 0.560361,
+      "articles": 3,
+      "raw_score": 0.984805,
+      "relative": 0.20367,
+      "score": 0.492402,
       "top_headline": "Chord Energy (CHRD) Stock Looks Undervalued As Its 57% Five Year Return Builds",
-      "weight": 0.710436
+      "weight": 0.493096
     },
     "CHTR": {
-      "articles": 6,
-      "raw_score": 0.152121,
-      "relative": -0.185749,
-      "score": 0.101414,
+      "articles": 5,
+      "raw_score": 0.146503,
+      "relative": -0.197168,
+      "score": 0.091564,
       "top_headline": "Why Did Charter Stock Jump?",
-      "weight": 0.642801
+      "weight": 0.446622
     },
     "CHWY": {
       "articles": 10,
       "raw_score": 0.88971,
-      "relative": 0.397229,
+      "relative": 0.39566,
       "score": 0.684392,
       "top_headline": "Chewy (CHWY) Stock Still Looks Rich On Its $200 Million Buyback",
-      "weight": 1.339955
+      "weight": 0.941575
     },
     "CI": {
       "articles": 2,
       "raw_score": 0.716528,
-      "relative": -0.000552,
+      "relative": -0.002121,
       "score": 0.286611,
       "top_headline": "CVS vs. CI: Which PBM Stock Is the Better Investment Now?",
-      "weight": 0.234606
+      "weight": 0.164856
     },
     "CIFR": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "IREN vs. CIFR: Which Stock Could Lead the 2027 AI Infrastructure Race?",
-      "weight": 0.04266
+      "weight": 0.029977
     },
     "CINF": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Is Cincinnati Financial (CINF) Too Expensive for Its Capital Returns?",
-      "weight": 0.025578
+      "weight": 0.017974
     },
     "CL": {
       "articles": 5,
       "raw_score": 0.91172,
-      "relative": 0.282662,
+      "relative": 0.281093,
       "score": 0.569825,
       "top_headline": "Colgate-Palmolive (CL) Q3 Growth Keeps The Story Strong As Valuation Questions Linger",
-      "weight": 1.044766
+      "weight": 0.734149
     },
     "CLF": {
       "articles": 3,
-      "raw_score": 0.574474,
-      "relative": 7.4e-05,
-      "score": 0.287237,
-      "top_headline": "Here's Why Cleveland-Cliffs (CLF) Gained But Lagged the Market Today",
-      "weight": 0.021993
+      "raw_score": 0.965894,
+      "relative": 0.194215,
+      "score": 0.482947,
+      "top_headline": "Why Cleveland-Cliffs (CLF) Is Getting Attention Now",
+      "weight": 0.138792
     },
     "CLS": {
       "articles": 2,
       "raw_score": -0.225736,
-      "relative": -0.377457,
+      "relative": -0.379026,
       "score": -0.090294,
       "top_headline": "Celestica (CLS) Declines More Than Market: Some Information for Investors",
-      "weight": 0.076778
+      "weight": 0.053951
     },
     "CLSK": {
       "articles": 8,
       "raw_score": 0.448835,
-      "relative": 0.039262,
+      "relative": 0.037693,
       "score": 0.326425,
       "top_headline": "CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead?",
-      "weight": 1.264012
+      "weight": 0.888211
     },
     "CLX": {
       "articles": 4,
       "raw_score": 0.913502,
-      "relative": 0.234838,
+      "relative": 0.233269,
       "score": 0.522001,
       "top_headline": "Clorox's Growth Prospects for 2027: Should You Buy or Hold?",
-      "weight": 0.606516
+      "weight": 0.426194
     },
     "CMCSA": {
       "articles": 9,
-      "raw_score": 0.175894,
-      "relative": -0.155243,
-      "score": 0.131921,
-      "top_headline": "Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield",
-      "weight": 0.73884
+      "raw_score": -0.156671,
+      "relative": -0.406235,
+      "score": -0.117503,
+      "top_headline": "Michael Burry Warns Netflix Could Make a \u201cBig Dumb Deal.\u201d Its Easy Subscriber Growth Is Over, He Says",
+      "weight": 1.136484
     },
     "CME": {
       "articles": 4,
       "raw_score": 1.0,
-      "relative": 0.284265,
+      "relative": 0.282696,
       "score": 0.571429,
       "top_headline": "CME Group (CME), What Is Behind The Fresh Attention?",
-      "weight": 0.469793
+      "weight": 0.33012
     },
     "CMG": {
-      "articles": 17,
-      "raw_score": 0.795576,
-      "relative": 0.389077,
-      "score": 0.67624,
+      "articles": 16,
+      "raw_score": 0.795292,
+      "relative": 0.380988,
+      "score": 0.66972,
       "top_headline": "Is Chipotle Stock Overvalued?",
-      "weight": 1.094425
+      "weight": 0.767978
     },
     "CMI": {
       "articles": 5,
       "raw_score": 0.464495,
-      "relative": 0.003146,
+      "relative": 0.001577,
       "score": 0.29031,
       "top_headline": "Cummins (CMI) Could Be 28% Undervalued After Its New $3b Buyback",
-      "weight": 0.181496
+      "weight": 0.127536
     },
     "CMS": {
       "articles": 1,
       "raw_score": -0.311475,
-      "relative": -0.365032,
+      "relative": -0.366601,
       "score": -0.077869,
       "top_headline": "How Is CMS Energy\u2019s Stock Performance Compared to Other Utility Stocks",
-      "weight": 0.046944
+      "weight": 0.032987
     },
     "CNP": {
       "articles": 1,
       "raw_score": 0.642857,
-      "relative": -0.126449,
+      "relative": -0.128018,
       "score": 0.160714,
       "top_headline": "CenterPoint Energy (CNP) Stock Looks Overvalued After Its 66% Five Year Run",
-      "weight": 0.392121
+      "weight": 0.27554
     },
     "COF": {
-      "articles": 10,
-      "raw_score": 0.130858,
-      "relative": -0.186503,
-      "score": 0.10066,
-      "top_headline": "Jim Cramer Says He May Have to Buy Capital One After Its Discover Deal Adds 24 Million Cardholders",
-      "weight": 0.660651
+      "articles": 12,
+      "raw_score": 0.168385,
+      "relative": -0.154024,
+      "score": 0.134708,
+      "top_headline": "Capital One (COF) Stock Looks Below Fair Value Even After News",
+      "weight": 1.327716
     },
     "COHR": {
       "articles": 5,
       "raw_score": 1.0,
-      "relative": 0.337837,
+      "relative": 0.336268,
       "score": 0.625,
       "top_headline": "Can Coherent's Manufacturing Expansion Unlock Its Next Growth Phase?",
-      "weight": 0.793263
+      "weight": 0.557419
     },
     "COIN": {
-      "articles": 24,
-      "raw_score": 0.167054,
-      "relative": -0.138671,
-      "score": 0.148493,
-      "top_headline": "Robinhood Is Up 17% in a Month. Are AI Trading Agents Really That Good?",
-      "weight": 3.019916
+      "articles": 25,
+      "raw_score": -0.050593,
+      "relative": -0.333905,
+      "score": -0.045172,
+      "top_headline": "Coinbase\u2019s Christmas Hack \u201cCould Be Costly.\u201d Circle Has 31% of USDC Riding on Coinbase",
+      "weight": 3.552081
     },
     "COO": {
       "articles": 5,
       "raw_score": 0.893209,
-      "relative": 0.271093,
+      "relative": 0.269524,
       "score": 0.558256,
       "top_headline": "The Cooper Companies, Inc. (COO) Faces Near-Term Challenges as Management Works Through Inventory Issues",
-      "weight": 0.334003
+      "weight": 0.234701
     },
     "COP": {
       "articles": 6,
       "raw_score": 0.487564,
-      "relative": 0.037879,
+      "relative": 0.03631,
       "score": 0.325042,
       "top_headline": "Are Middle East Supply Risks Altering The Investment Case For ConocoPhillips Stock?",
-      "weight": 0.496257
+      "weight": 0.348716
     },
     "COR": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Cardinal Health vs. Cencora: Which Drug Distributor Is a Better Buy?",
-      "weight": 0.224972
+      "weight": 0.158086
     },
     "CORZ": {
       "articles": 1,
       "raw_score": -0.78022,
-      "relative": -0.482218,
+      "relative": -0.483787,
       "score": -0.195055,
       "top_headline": "KEEL, CIFR, CORZ, GEMI, CLSK, RIOT \u2014 Keefe Bruyette Turns Cautious On Crypto Stocks, Slashes Price Targets As Quantum Fears Cloud 2027 Outlook",
-      "weight": 0.146419
+      "weight": 0.102887
     },
     "COST": {
       "articles": 20,
-      "raw_score": 0.421565,
-      "relative": 0.079415,
-      "score": 0.366579,
-      "top_headline": "3 Stocks That Deserve a Spot on Wall Street\u2019s Nice List",
-      "weight": 1.983745
+      "raw_score": 0.011215,
+      "relative": -0.27898,
+      "score": 0.009752,
+      "top_headline": "3 Defensive Stocks for Sticky Inflation Including Costco Stock",
+      "weight": 1.958155
     },
     "CPB": {
       "articles": 3,
       "raw_score": 0.657017,
-      "relative": 0.041346,
+      "relative": 0.039777,
       "score": 0.328509,
       "top_headline": "Can Campbell's Stronger Consumption Trends Support FY27 Sales?",
-      "weight": 0.313347
+      "weight": 0.220187
     },
     "CPRT": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Copart (CPRT) Soars by Double Digits as Analyst Goes Bullish",
-      "weight": 0.010492
+      "weight": 0.007373
     },
     "CRDO": {
       "articles": 7,
       "raw_score": 0.412589,
-      "relative": 0.001649,
+      "relative": 8e-05,
       "score": 0.288812,
       "top_headline": "ALAB's Strong AI Push Fuels Revenue Growth: Can it Beat MRVL & CRDO?",
-      "weight": 1.171213
+      "weight": 0.823002
     },
     "CRM": {
-      "articles": 27,
-      "raw_score": 0.415592,
-      "relative": 0.08687,
-      "score": 0.374033,
+      "articles": 25,
+      "raw_score": 0.491635,
+      "relative": 0.150228,
+      "score": 0.43896,
       "top_headline": "Salesforce (CRM) Raises Full-Year Revenue Forecast Driven by AI Business Outperformance",
-      "weight": 2.399584
+      "weight": 1.902545
     },
     "CROX": {
       "articles": 3,
       "raw_score": 0.076117,
-      "relative": -0.249105,
+      "relative": -0.250673,
       "score": 0.038059,
       "top_headline": "Crocs (CROX) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "weight": 0.095988
+      "weight": 0.06745
     },
     "CRS": {
       "articles": 4,
       "raw_score": 1.0,
-      "relative": 0.284265,
+      "relative": 0.282696,
       "score": 0.571429,
       "top_headline": "Carpenter (CRS) Upgraded to Buy: What Does It Mean for the Stock?",
-      "weight": 0.677648
+      "weight": 0.476178
     },
     "CRWD": {
       "articles": 19,
       "raw_score": 0.686292,
-      "relative": 0.305544,
+      "relative": 0.303975,
       "score": 0.592707,
       "top_headline": "Is Earnings Beat Altering The Investment Case For CrowdStrike Stock (CRWD)?",
-      "weight": 2.510852
+      "weight": 1.764356
     },
     "CSCO": {
       "articles": 14,
-      "raw_score": 0.790499,
-      "relative": 0.363836,
-      "score": 0.650999,
+      "raw_score": 0.813121,
+      "relative": 0.380897,
+      "score": 0.669629,
       "top_headline": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-      "weight": 2.038343
+      "weight": 1.594827
     },
     "CSGP": {
       "articles": 2,
       "raw_score": 0.962895,
-      "relative": 0.097995,
+      "relative": 0.096426,
       "score": 0.385158,
       "top_headline": "CoStar Group (CSGP) Gets a Major Boost From AI Boom. Here\u2019s What You Need to Know",
-      "weight": 0.225837
+      "weight": 0.158694
     },
     "CSX": {
       "articles": 11,
       "raw_score": 0.729233,
-      "relative": 0.285806,
+      "relative": 0.284237,
       "score": 0.572969,
       "top_headline": "CSX (CSX) Stock Looks Fully Priced On Its Cash Flow Outlook",
-      "weight": 1.026156
+      "weight": 0.721071
     },
     "CTAS": {
       "articles": 7,
       "raw_score": 0.817247,
-      "relative": 0.28491,
+      "relative": 0.283341,
       "score": 0.572073,
       "top_headline": "Cintas Corporation (CTAS) Positioned to Benefit from In-House Uniform Management Market",
-      "weight": 0.748046
+      "weight": 0.525646
     },
     "CTSH": {
       "articles": 4,
       "raw_score": 0.177068,
-      "relative": -0.185982,
+      "relative": -0.18755,
       "score": 0.101182,
       "top_headline": "Cognizant Technology Solutions Corp. (CTSH) Rallied as AI Enthusiasm Broadens to IT Services",
-      "weight": 0.768502
+      "weight": 0.54002
     },
     "CTVA": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "5 Agriculture Operations Stocks to Watch Amid Cost Pressures",
-      "weight": 0.021413
+      "weight": 0.015047
     },
     "CVNA": {
       "articles": 5,
       "raw_score": -0.303189,
-      "relative": -0.476656,
+      "relative": -0.478225,
       "score": -0.189493,
       "top_headline": "Carvana (CVNA) Stock Declines While Market Improves: Some Information for Investors",
-      "weight": 0.200957
+      "weight": 0.141211
     },
     "CVS": {
-      "articles": 17,
-      "raw_score": 0.844966,
-      "relative": 0.431058,
-      "score": 0.718221,
-      "top_headline": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
-      "weight": 1.819136
+      "articles": 15,
+      "raw_score": 0.876485,
+      "relative": 0.441672,
+      "score": 0.730404,
+      "top_headline": "BP or CVS: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
+      "weight": 1.587509
     },
     "CVX": {
-      "articles": 25,
-      "raw_score": 0.81953,
-      "relative": 0.44456,
-      "score": 0.731724,
+      "articles": 24,
+      "raw_score": 0.839454,
+      "relative": 0.45745,
+      "score": 0.746182,
       "top_headline": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion",
-      "weight": 1.850167
+      "weight": 1.446491
     },
     "CW": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Curtiss Wright (CW) Stock Looks Hard To Call On Cash Flow",
-      "weight": 0.132648
+      "weight": 0.093211
     },
     "CYTK": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "What Cytokinetics (CYTK)'s MYQORZO Commercialization Deal Means For Shareholders",
-      "weight": 0.002852
+      "weight": 0.002004
     },
     "D": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Is Dominion Energy (D) Stock Priced Right After The Surcharge Deal?",
-      "weight": 0.194435
+      "weight": 0.136628
     },
     "DAL": {
-      "articles": 6,
-      "raw_score": 0.838978,
-      "relative": 0.272156,
-      "score": 0.559319,
+      "articles": 5,
+      "raw_score": 0.838301,
+      "relative": 0.235206,
+      "score": 0.523938,
       "top_headline": "Delta Air Lines (DAL) Stock May Be Undervalued As A Big Investor Lifts Its Stake",
-      "weight": 0.370795
+      "weight": 0.259464
     },
     "DASH": {
-      "articles": 9,
-      "raw_score": 0.051268,
-      "relative": -0.248713,
-      "score": 0.038451,
+      "articles": 8,
+      "raw_score": 0.045016,
+      "relative": -0.255994,
+      "score": 0.032739,
       "top_headline": "DoorDash Is Down 19% in 2026. The DOJ Just Made Its $17 Billion Instacart Deal a Longer Wait",
-      "weight": 0.861879
+      "weight": 0.599631
     },
     "DD": {
       "articles": 3,
       "raw_score": 0.835626,
-      "relative": 0.13065,
+      "relative": 0.129081,
       "score": 0.417813,
       "top_headline": "DuPont to Acquire Nelipak in $1.63 Billion Deal to Strengthen Healthcare Portfolio",
-      "weight": 0.072161
+      "weight": 0.050707
     },
     "DDOG": {
       "articles": 13,
       "raw_score": 0.519015,
-      "relative": 0.134537,
+      "relative": 0.132968,
       "score": 0.4217,
       "top_headline": "Is AI Product Growth Altering The Investment Case For Datadog Stock (DDOG)?",
-      "weight": 0.98346
+      "weight": 0.691069
     },
     "DE": {
       "articles": 11,
       "raw_score": -0.026134,
-      "relative": -0.307697,
+      "relative": -0.309266,
       "score": -0.020534,
       "top_headline": "Learn Why The Bull Case For Deere Stock Could Change Following Earnings Miss",
-      "weight": 3.536456
+      "weight": 2.485039
     },
     "DECK": {
       "articles": 5,
       "raw_score": 0.490184,
-      "relative": 0.019202,
+      "relative": 0.017633,
       "score": 0.306365,
       "top_headline": "Deckers Rides Wholesale Strength as HOKA & UGG Demand Holds Firm",
-      "weight": 0.454606
+      "weight": 0.319448
     },
     "DG": {
-      "articles": 14,
-      "raw_score": 0.726255,
-      "relative": 0.31093,
-      "score": 0.598093,
+      "articles": 12,
+      "raw_score": 0.724706,
+      "relative": 0.291033,
+      "score": 0.579765,
       "top_headline": "TJ Maxx, Ross and Dollar General All Pay Dividends but One Hasn\u2019t Raised Its Payout Since 2023",
-      "weight": 1.031648
+      "weight": 0.717594
     },
     "DHI": {
       "articles": 2,
       "raw_score": 0.776486,
-      "relative": 0.023431,
+      "relative": 0.021862,
       "score": 0.310594,
       "top_headline": "D.R. Horton (DHI) Stock Looks Stretched On Cash Flow Value",
-      "weight": 0.055052
+      "weight": 0.038684
     },
     "DHR": {
       "articles": 7,
       "raw_score": 0.977439,
-      "relative": 0.397044,
+      "relative": 0.395475,
       "score": 0.684207,
       "top_headline": "Danaher Gains From Robust Biotechnology Segment: What's Ahead?",
-      "weight": 0.775543
+      "weight": 0.544968
     },
     "DIS": {
       "articles": 23,
       "raw_score": 0.810502,
-      "relative": 0.429819,
+      "relative": 0.42825,
       "score": 0.716982,
       "top_headline": "Disney (DIS) Stock Sees Modest Fair Value Lift As Analysts Split On Earnings Path",
-      "weight": 2.949796
+      "weight": 2.072798
     },
     "DKNG": {
       "articles": 8,
       "raw_score": -0.252047,
-      "relative": -0.47047,
+      "relative": -0.472039,
       "score": -0.183307,
       "top_headline": "DraftKings (DKNG) Faces California Lawsuit, Is The Stock A Bargain?",
-      "weight": 1.115058
+      "weight": 0.783542
     },
     "DKS": {
       "articles": 3,
       "raw_score": 0.529001,
-      "relative": -0.022663,
+      "relative": -0.024232,
       "score": 0.2645,
       "top_headline": "Dick's (DKS) Down 19.9% Since Last Earnings Report: Can It Rebound?",
-      "weight": 0.449071
+      "weight": 0.315559
     },
     "DLR": {
-      "articles": 3,
-      "raw_score": 0.113187,
-      "relative": -0.23057,
-      "score": 0.056594,
-      "top_headline": "Digital Realty Trust Sees Double-Digit FFO Growth Beyond 2027 as Data Center Demand Surges",
-      "weight": 0.145784
+      "articles": 2,
+      "raw_score": 0.045644,
+      "relative": -0.270474,
+      "score": 0.018258,
+      "top_headline": "3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027",
+      "weight": 0.095191
     },
     "DLTR": {
-      "articles": 7,
-      "raw_score": 0.897294,
-      "relative": 0.340943,
-      "score": 0.628106,
+      "articles": 8,
+      "raw_score": 0.618319,
+      "relative": 0.160954,
+      "score": 0.449686,
       "top_headline": "Dollar Tree Stock Rises 30% in 3 Months: What's Next for Investors?",
-      "weight": 1.017892
+      "weight": 0.838566
     },
     "DOCN": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "DigitalOcean Targets 60% Growth as AI Business Surges, CFO Says",
-      "weight": 0.020747
+      "weight": 0.014579
     },
     "DOCU": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "AI Workflows, International Sales Have DocuSign Shares Climbing",
-      "weight": 0.010174
+      "weight": 0.007149
     },
     "DOV": {
       "articles": 1,
       "raw_score": 0.0,
-      "relative": -0.287163,
+      "relative": -0.288732,
       "score": 0.0,
       "top_headline": "Dover Corporation Stock: Is DOV Underperforming the Industrial Sector?",
-      "weight": 0.007293
+      "weight": 0.005125
     },
     "DOW": {
       "articles": 6,
       "raw_score": 0.764293,
-      "relative": 0.222365,
+      "relative": 0.220796,
       "score": 0.509528,
       "top_headline": "Is Dow (DOW) Stock Undervalued Right Now?",
-      "weight": 0.246236
+      "weight": 0.173028
     },
     "DRI": {
       "articles": 6,
       "raw_score": 0.401278,
-      "relative": -0.019644,
+      "relative": -0.021213,
       "score": 0.267519,
       "top_headline": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst",
-      "weight": 0.649882
+      "weight": 0.456667
     },
     "DTE": {
       "articles": 6,
       "raw_score": 0.873777,
-      "relative": 0.295355,
+      "relative": 0.293786,
       "score": 0.582518,
       "top_headline": "DTE Energy Stock Has an Opportunity Investors Shouldn\u2019t Overlook",
-      "weight": 0.078531
+      "weight": 0.055183
     },
     "DUK": {
       "articles": 10,
       "raw_score": 0.824783,
-      "relative": 0.347285,
+      "relative": 0.345716,
       "score": 0.634448,
       "top_headline": "Rate Approval Could Be A Big Deal For Duke Energy Stock (DUK)",
-      "weight": 1.25301
+      "weight": 0.88048
     },
     "DUOL": {
       "articles": 3,
       "raw_score": 0.306937,
-      "relative": -0.133695,
+      "relative": -0.135264,
       "score": 0.153468,
       "top_headline": "Duolingo (DUOL) Stock Looks Below Fair Value on Cash Flow",
-      "weight": 0.034672
+      "weight": 0.024364
     },
     "DVA": {
       "articles": 1,
       "raw_score": -1.0,
-      "relative": -0.537163,
+      "relative": -0.538732,
       "score": -0.25,
       "top_headline": "Here's Why DaVita HealthCare (DVA) Fell More Than Broader Market",
-      "weight": 0.003905
+      "weight": 0.002744
     },
     "DVN": {
       "articles": 5,
       "raw_score": 1.0,
-      "relative": 0.337837,
+      "relative": 0.336268,
       "score": 0.625,
       "top_headline": "Devon Energy (DVN) Is Doubling Its Buybacks. Can Oil Prices Cooperate?",
-      "weight": 0.218616
+      "weight": 0.15362
     },
     "DXCM": {
       "articles": 4,
       "raw_score": 1.0,
-      "relative": 0.284265,
+      "relative": 0.282696,
       "score": 0.571429,
       "top_headline": "Can DexCom (DXCM) Justify Its Price As Cash Flow Builds?",
-      "weight": 0.061139
+      "weight": 0.042962
     },
     "EBAY": {
       "articles": 5,
       "raw_score": 0.607364,
-      "relative": 0.092439,
+      "relative": 0.09087,
       "score": 0.379602,
       "top_headline": "How Investors Are Reacting To eBay (EBAY) Live Selling Push",
-      "weight": 0.929898
+      "weight": 0.653432
     },
     "ED": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Top Wind Energy Stocks to Add to Your Portfolio For Long-Term Gain",
-      "weight": 0.020058
+      "weight": 0.014095
     },
     "EFX": {
       "articles": 1,
       "raw_score": -0.0625,
-      "relative": -0.302788,
+      "relative": -0.304357,
       "score": -0.015625,
       "top_headline": "Equifax Stock: Is EFX Underperforming the Industrial Sector?",
-      "weight": 0.006653
+      "weight": 0.004675
     },
     "EG": {
       "articles": 5,
       "raw_score": -0.022173,
-      "relative": -0.301021,
+      "relative": -0.30259,
       "score": -0.013858,
       "top_headline": "Did Earnings Miss Just Shift Everest Group (EG) Investment Narrative?",
-      "weight": 0.50406
+      "weight": 0.354199
     },
     "EIX": {
       "articles": 3,
       "raw_score": 0.850366,
-      "relative": 0.13802,
+      "relative": 0.136451,
       "score": 0.425183,
       "top_headline": "Edison International (EIX) Stock May Be Below Fair Value As Wildfire Claims Near Deadline",
-      "weight": 0.120596
+      "weight": 0.084742
     },
     "EL": {
       "articles": 8,
       "raw_score": 0.758447,
-      "relative": 0.264435,
+      "relative": 0.262866,
       "score": 0.551598,
       "top_headline": "Raised Outlook Could Be A Big Moment For Est\u00e9e Lauder Stock (EL)",
-      "weight": 2.131725
+      "weight": 1.497946
     },
     "ELF": {
       "articles": 6,
       "raw_score": -0.110022,
-      "relative": -0.360511,
+      "relative": -0.36208,
       "score": -0.073348,
       "top_headline": "Is ELF Stock's Fall A Bargain Or A Warning?",
-      "weight": 1.102327
+      "weight": 0.774597
     },
     "ELV": {
       "articles": 4,
       "raw_score": 0.636163,
-      "relative": 0.076358,
+      "relative": 0.074789,
       "score": 0.363522,
       "top_headline": "Elevance Health Estimates Rise: Is the Stock a Buy Right Now?",
-      "weight": 0.288619
+      "weight": 0.20281
     },
     "EMR": {
       "articles": 7,
       "raw_score": 1.0,
-      "relative": 0.412837,
+      "relative": 0.411268,
       "score": 0.7,
       "top_headline": "4 Manufacturing Electronics Stocks to Watch on Promising Industry Trends",
-      "weight": 0.3371
+      "weight": 0.236878
     },
     "ENPH": {
       "articles": 2,
       "raw_score": -1.0,
-      "relative": -0.687163,
+      "relative": -0.688732,
       "score": -0.4,
       "top_headline": "ENPH vs SEDG pairs trade: fundamentals and spread analysis",
-      "weight": 0.105839
-    },
-    "ENTG": {
-      "articles": 2,
-      "raw_score": 0.343602,
-      "relative": -0.149723,
-      "score": 0.137441,
-      "top_headline": "Entegris (ENTG) Stock Looks Fully Priced Following Its 58% Run",
-      "weight": 0.014421
+      "weight": 0.074373
     },
     "EOG": {
       "articles": 8,
-      "raw_score": 0.296658,
-      "relative": -0.071412,
-      "score": 0.215752,
-      "top_headline": "EOG Resources or Avery Dennison: Only One Gets My Dividend Dollars for the Next 10 Years",
-      "weight": 0.3354
+      "raw_score": 0.768549,
+      "relative": 0.270212,
+      "score": 0.558945,
+      "top_headline": "EOG Resources or RLI: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine",
+      "weight": 0.716202
     },
     "EQIX": {
-      "articles": 8,
-      "raw_score": 0.674396,
-      "relative": 0.203306,
-      "score": 0.49047,
+      "articles": 7,
+      "raw_score": 0.67353,
+      "relative": 0.182739,
+      "score": 0.471471,
       "top_headline": "Equinix (EQIX): Is Its Data Center Growth Story Already Reflected in the Stock Price?",
-      "weight": 0.553363
+      "weight": 0.387813
     },
     "EQT": {
       "articles": 5,
       "raw_score": 0.096731,
-      "relative": -0.226706,
+      "relative": -0.228275,
       "score": 0.060457,
       "top_headline": "Natural Gas Falls 10% Weekly, but Multi-Month Rally Offers Hope",
-      "weight": 0.298685
+      "weight": 0.209884
     },
     "ES": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Eversource Energy (ES) Stock Looks Discounted Against Its Earnings Value",
-      "weight": 0.077364
+      "weight": 0.054363
     },
     "ESS": {
       "articles": 2,
       "raw_score": -0.183194,
-      "relative": -0.360441,
+      "relative": -0.36201,
       "score": -0.073277,
       "top_headline": "Essex Property Trust (ESS), Why Is It Back In The Spotlight?",
-      "weight": 0.465504
+      "weight": 0.327106
     },
     "ETN": {
       "articles": 7,
       "raw_score": 0.979427,
-      "relative": 0.398435,
+      "relative": 0.396867,
       "score": 0.685599,
       "top_headline": "Eaton (ETN) Stock May Trade Near Fair Value As Cash Flow Grows",
-      "weight": 0.922306
+      "weight": 0.648097
     },
     "ETR": {
       "articles": 2,
       "raw_score": 0.914431,
-      "relative": 0.078609,
+      "relative": 0.07704,
       "score": 0.365772,
       "top_headline": "Is Entergy (ETR) Priced For Too Much Dividend Growth?",
-      "weight": 0.042154
+      "weight": 0.029621
     },
     "EVR": {
       "articles": 2,
       "raw_score": 0.507054,
-      "relative": -0.084341,
+      "relative": -0.08591,
       "score": 0.202822,
       "top_headline": "Evercore (EVR) Stock Looks Reasonable Given Strong Excess Returns",
-      "weight": 0.017579
+      "weight": 0.012353
     },
     "EVRG": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "EVRG vs. FE: Which Electric Utility Stock Offers Better Return?",
-      "weight": 0.6058
+      "weight": 0.425691
     },
     "EW": {
       "articles": 1,
       "raw_score": 0.384615,
-      "relative": -0.191009,
+      "relative": -0.192578,
       "score": 0.096154,
       "top_headline": "Is Edwards Lifesciences Stock Worth Keeping in Your Portfolio Now?",
-      "weight": 0.245139
+      "weight": 0.172257
     },
     "EXC": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Exelon Corporation (EXC) vs. AEP and DUK: Can a $41.7 Billion Grid Investment Turn Into Sustainable Earnings Growth?",
-      "weight": 0.011944
+      "weight": 0.008393
     },
     "EXEL": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Exelixis Shares Higher on Strong CABOMETYX Sales, Pipeline Progress",
-      "weight": 0.014661
+      "weight": 0.010302
     },
     "EXPD": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Expeditors EPS Estimates Northbound: Should Investors Buy the Stock?",
-      "weight": 0.340361
+      "weight": 0.239169
     },
     "EXPE": {
       "articles": 10,
       "raw_score": 0.550169,
-      "relative": 0.136044,
+      "relative": 0.134475,
       "score": 0.423207,
       "top_headline": "Expedia Group (EXPE) Stock May Still Be A Bargain On Earnings",
-      "weight": 0.723526
+      "weight": 0.508416
     },
     "EXR": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Extra Space Storage (EXR) Stock Could Trade At A Discount Despite Its 28% Run",
-      "weight": 0.380735
+      "weight": 0.267539
     },
     "F": {
       "articles": 4,
       "raw_score": 0.513787,
-      "relative": 0.00643,
+      "relative": 0.004861,
       "score": 0.293593,
       "top_headline": "Ford Motor (F) Gets Congressional Cover, Is The Valuation Case Strong Enough?",
-      "weight": 0.537401
+      "weight": 0.377627
     },
     "FANG": {
       "articles": 2,
       "raw_score": -0.280844,
-      "relative": -0.399501,
+      "relative": -0.40107,
       "score": -0.112338,
       "top_headline": "EOG Resources vs. Diamondback: Which Oil Stock Has the Edge?",
-      "weight": 0.177172
+      "weight": 0.124497
     },
     "FCEL": {
       "articles": 6,
       "raw_score": 0.357152,
-      "relative": -0.049062,
+      "relative": -0.050631,
       "score": 0.238101,
       "top_headline": "Can FuelCell Energy Turn Its $4B Backlog Into Revenue Growth?",
-      "weight": 0.373943
+      "weight": 0.262767
     },
     "FCX": {
       "articles": 10,
-      "raw_score": 0.122754,
-      "relative": -0.192737,
-      "score": 0.094426,
+      "raw_score": 0.195307,
+      "relative": -0.138496,
+      "score": 0.150236,
       "top_headline": "Freeport McMoRan (FCX) Stock May Trade At A Discount On Copper Price Rebound",
-      "weight": 1.97613
+      "weight": 1.510622
     },
     "FDS": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "What Is FactSet Research Systems (FDS) Telling Investors With Its $1 Billion Buyback?",
-      "weight": 0.068247
+      "weight": 0.047957
     },
     "FDX": {
-      "articles": 7,
-      "raw_score": 0.873702,
-      "relative": 0.324428,
-      "score": 0.611591,
+      "articles": 8,
+      "raw_score": 0.777984,
+      "relative": 0.277074,
+      "score": 0.565806,
       "top_headline": "UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?",
-      "weight": 0.742295
+      "weight": 0.847958
     },
     "FE": {
       "articles": 4,
       "raw_score": 1.0,
-      "relative": 0.284265,
+      "relative": 0.282696,
       "score": 0.571429,
       "top_headline": "FirstEnergy (FE) Stock Looks Reasonable Following Its 42% 3 Year Run",
-      "weight": 1.779951
+      "weight": 1.250757
     },
     "FFIV": {
       "articles": 3,
       "raw_score": 0.931634,
-      "relative": 0.178654,
+      "relative": 0.177085,
       "score": 0.465817,
       "top_headline": "Did Margin Gains Just Shift F5's (FFIV) Stock Narrative?",
-      "weight": 0.093787
+      "weight": 0.065903
     },
     "FICO": {
       "articles": 7,
       "raw_score": 0.474577,
-      "relative": 0.045041,
+      "relative": 0.043472,
       "score": 0.332204,
       "top_headline": "Fund Exited Fair Isaac Corporation (FICO) Position Amid Growing Regulatory Scrutiny",
-      "weight": 0.570586
+      "weight": 0.400946
     },
     "FIS": {
       "articles": 4,
       "raw_score": 0.025641,
-      "relative": -0.272511,
+      "relative": -0.27408,
       "score": 0.014652,
       "top_headline": "Jim Cramer Would Sell Fidelity National Information Services on One Condition",
-      "weight": 0.240601
+      "weight": 0.169068
     },
     "FITB": {
       "articles": 6,
       "raw_score": 0.914444,
-      "relative": 0.322466,
+      "relative": 0.320897,
       "score": 0.609629,
       "top_headline": "5 Undervalued Bank Stocks to Watch for a Potential Comeback in 2027",
-      "weight": 0.229101
+      "weight": 0.160987
     },
     "FLEX": {
       "articles": 7,
       "raw_score": 0.972829,
-      "relative": 0.393817,
+      "relative": 0.392248,
       "score": 0.680981,
       "top_headline": "Flex (FLEX) Stock Could Be A Bargain On Cash Flow",
-      "weight": 1.118342
+      "weight": 0.78585
     },
     "FMC": {
       "articles": 4,
       "raw_score": -0.260664,
-      "relative": -0.436114,
+      "relative": -0.437683,
       "score": -0.148951,
       "top_headline": "FMC (FMC) Stock Fair Value Moves Lower As Analysts Debate Turnaround And Liquidity",
-      "weight": 0.767101
+      "weight": 0.539035
     },
     "FNV": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Can Franco-Nevada's Development Projects Fuel Long-Term Growth?",
-      "weight": 0.057655
+      "weight": 0.040513
     },
     "FORM": {
       "articles": 7,
       "raw_score": 0.346037,
-      "relative": -0.044937,
+      "relative": -0.046506,
       "score": 0.242226,
       "top_headline": "Is FormFactor (FORM) Stock Undervalued, Or Is Its Cash Flow Priced In?",
-      "weight": 2.196172
+      "weight": 1.543233
     },
     "FOXA": {
       "articles": 2,
       "raw_score": 0.342723,
-      "relative": -0.150074,
+      "relative": -0.151643,
       "score": 0.137089,
       "top_headline": "Fox Corporation (FOXA) Detracted on $22B Roku Purchase Despite Strong World Cup Broadcasts",
-      "weight": 0.407169
+      "weight": 0.286115
     },
     "FROG": {
       "articles": 3,
       "raw_score": 0.071257,
-      "relative": -0.251535,
+      "relative": -0.253104,
       "score": 0.035628,
       "top_headline": "JFrog\u2019s 60% Cloud Revenue Growth Adds a New Dimension to Jim Cramer\u2019s Warning",
-      "weight": 0.620556
+      "weight": 0.43606
     },
     "FRT": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Is Federal Realty Investment Trust (FRT) Trading At A Discount To Cash Flow?",
-      "weight": 0.112354
+      "weight": 0.07895
     },
     "FSLR": {
-      "articles": 7,
-      "raw_score": 0.118914,
-      "relative": -0.203923,
-      "score": 0.08324,
+      "articles": 6,
+      "raw_score": 0.115399,
+      "relative": -0.211799,
+      "score": 0.076933,
       "top_headline": "How Solid Is First Solar's 58% Margin?",
-      "weight": 0.85575
+      "weight": 0.598939
     },
     "FTNT": {
       "articles": 9,
       "raw_score": 0.600684,
-      "relative": 0.16335,
+      "relative": 0.161781,
       "score": 0.450513,
       "top_headline": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200?",
-      "weight": 1.392833
+      "weight": 0.978732
     },
     "FTV": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Fortive (FTV) Stock Looks Fairly Valued Even With Strong Cash Flow",
-      "weight": 0.494187
+      "weight": 0.347261
     },
     "GD": {
       "articles": 4,
       "raw_score": 0.803372,
-      "relative": 0.171907,
+      "relative": 0.170338,
       "score": 0.45907,
       "top_headline": "3 Dividend Aristocrats to Buy for Sustainable Payout Growth in 2027",
-      "weight": 0.531996
+      "weight": 0.373829
     },
     "GE": {
-      "articles": 13,
-      "raw_score": 0.164983,
-      "relative": -0.153115,
-      "score": 0.134048,
-      "top_headline": "Has GE Aerospace Stock Changed What You Own?",
-      "weight": 1.920548
+      "articles": 14,
+      "raw_score": 0.341829,
+      "relative": -0.007226,
+      "score": 0.281506,
+      "top_headline": "Will Ohio Engine Expansion Change GE Stock's Narrative",
+      "weight": 1.71217
     },
     "GEHC": {
       "articles": 4,
       "raw_score": 0.424208,
-      "relative": -0.044759,
+      "relative": -0.046328,
       "score": 0.242404,
       "top_headline": "GE HealthCare (GEHC) Gets FDA Clearance For Carestation 850 Anesthesia System",
-      "weight": 0.110233
+      "weight": 0.07746
     },
     "GEN": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Is Gen Digital Stock Outperforming the S&P 500?",
-      "weight": 0.120596
+      "weight": 0.084742
     },
     "GEV": {
       "articles": 4,
       "raw_score": 0.962771,
-      "relative": 0.262992,
+      "relative": 0.261423,
       "score": 0.550155,
       "top_headline": "Here\u2019s What Pressured GE Vernova (GEV) in Q3",
-      "weight": 0.868688
+      "weight": 0.61042
     },
     "GFS": {
       "articles": 4,
       "raw_score": 0.557515,
-      "relative": 0.031417,
+      "relative": 0.029848,
       "score": 0.31858,
       "top_headline": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report \u2014 Nvidia Chips In Iranian Drones Spark Debate",
-      "weight": 0.097037
+      "weight": 0.068187
     },
     "GILD": {
       "articles": 18,
       "raw_score": 0.915746,
-      "relative": 0.497762,
+      "relative": 0.496193,
       "score": 0.784925,
       "top_headline": "Gilead Sciences (GILD), What Is Behind The Fresh Attention?",
-      "weight": 2.702521
+      "weight": 1.89904
     },
     "GIS": {
       "articles": 4,
       "raw_score": -0.571927,
-      "relative": -0.613979,
+      "relative": -0.615548,
       "score": -0.326816,
       "top_headline": "General Mills Has Fallen 35% in a Year. What Will It Take to Get GIS Stock Back to $47?",
-      "weight": 0.869248
+      "weight": 0.610814
     },
     "GL": {
       "articles": 1,
       "raw_score": -0.684211,
-      "relative": -0.458216,
+      "relative": -0.459785,
       "score": -0.171053,
       "top_headline": "Globe Life (GL) Stock Gets Fair Value Trim As Analysts Weigh Health Margin Pressure",
-      "weight": 0.033161
+      "weight": 0.023302
     },
     "GLW": {
       "articles": 3,
       "raw_score": 0.859996,
-      "relative": 0.142835,
+      "relative": 0.141266,
       "score": 0.429998,
       "top_headline": "Corning Rides on AI Infrastructure Strength: Will it Sustain?",
-      "weight": 0.530552
+      "weight": 0.372815
     },
     "GLXY": {
       "articles": 7,
       "raw_score": 0.766666,
-      "relative": 0.249503,
+      "relative": 0.247934,
       "score": 0.536666,
       "top_headline": "Galaxy Digital (GLXY) Rallies Into Year-End. Here\u2019s What\u2019s Driving the Gains",
-      "weight": 0.870126
+      "weight": 0.611431
     },
     "GM": {
-      "articles": 11,
-      "raw_score": 0.74304,
-      "relative": 0.296654,
-      "score": 0.583817,
+      "articles": 10,
+      "raw_score": 0.746129,
+      "relative": 0.285213,
+      "score": 0.573946,
       "top_headline": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
-      "weight": 0.955889
+      "weight": 0.670507
     },
     "GNRC": {
-      "articles": 1,
+      "articles": 2,
       "raw_score": 1.0,
-      "relative": -0.037163,
-      "score": 0.25,
-      "top_headline": "Amazon Partnership Expansion Drives Generac Holdings\u2019 (GNRC) Late-Quarter Rebound",
-      "weight": 0.020958
+      "relative": 0.111268,
+      "score": 0.4,
+      "top_headline": "Generac (GNRC) Stock May Be 11% Undervalued Following AI Backup Power Demand",
+      "weight": 0.484866
     },
     "GOOG": {
-      "articles": 2,
-      "raw_score": 0.816463,
-      "relative": 0.039422,
-      "score": 0.326585,
+      "articles": 1,
+      "raw_score": 1.0,
+      "relative": -0.038732,
+      "score": 0.25,
       "top_headline": "Opinion: \u201c99% of the Population\u201d Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft\u2019s Build?",
-      "weight": 0.01782
+      "weight": 0.009936
     },
     "GOOGL": {
-      "articles": 53,
-      "raw_score": 0.170423,
-      "relative": -0.12587,
-      "score": 0.161294,
-      "top_headline": "Big Tech\u2019s Buybacks Have Collapsed This Year. That Cash Is \u201cFlowing Into the Microns,\u201d per Josh Brown",
-      "weight": 3.096499
+      "articles": 51,
+      "raw_score": 0.097951,
+      "relative": -0.196223,
+      "score": 0.092509,
+      "top_headline": "Greg Abel\u2019s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+      "weight": 3.299668
     },
     "GPC": {
-      "articles": 4,
-      "raw_score": -0.228837,
-      "relative": -0.417927,
-      "score": -0.130764,
+      "articles": 3,
+      "raw_score": -0.23576,
+      "relative": -0.406612,
+      "score": -0.11788,
       "top_headline": "Genuine Parts (GPC) Stock Still Looks Undervalued After A 7% Slide",
-      "weight": 0.266281
+      "weight": 0.186065
     },
     "GPN": {
       "articles": 5,
       "raw_score": 0.371479,
-      "relative": -0.054989,
+      "relative": -0.056558,
       "score": 0.232174,
       "top_headline": "Can Strong Revenue Growth and Earnings Execution Support Global Payments\u2019 (GPN) Further Upside?",
-      "weight": 0.323773
+      "weight": 0.227513
     },
     "GS": {
-      "articles": 46,
-      "raw_score": 0.36774,
-      "relative": 0.058062,
-      "score": 0.345225,
+      "articles": 45,
+      "raw_score": 0.391756,
+      "relative": 0.078539,
+      "score": 0.367271,
       "top_headline": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?",
-      "weight": 4.516848
+      "weight": 3.53967
     },
     "GWW": {
       "articles": 5,
       "raw_score": 1.0,
-      "relative": 0.337837,
+      "relative": 0.336268,
       "score": 0.625,
       "top_headline": "Will Higher EPS Estimates Change Grainger's (GWW) Narrative",
-      "weight": 1.557701
+      "weight": 1.094584
     },
     "HAL": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Halliburton\u2019s tight fracking market has UBS eyeing higher prices",
-      "weight": 0.02135
+      "weight": 0.015002
     },
     "HALO": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Halozyme Therapeutics (HALO): Royalties Up 44%, but a Merck Patent Fight Is Unresolved",
-      "weight": 0.161899
+      "weight": 0.113765
     },
     "HAS": {
       "articles": 8,
       "raw_score": 0.012106,
-      "relative": -0.278359,
+      "relative": -0.279928,
       "score": 0.008805,
       "top_headline": "Is Hasbro (HAS) Still Undervalued After Its Recent Run Ahead Of Earnings?",
-      "weight": 0.266375
+      "weight": 0.18718
     },
     "HBAN": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "5 Undervalued Bank Stocks to Watch for a Potential Comeback in 2027",
-      "weight": 0.205153
+      "weight": 0.14416
     },
     "HCA": {
       "articles": 2,
       "raw_score": 0.427998,
-      "relative": -0.115964,
+      "relative": -0.117533,
       "score": 0.171199,
       "top_headline": "Can HCA Healthcare (HCA) Stay Cheap After The $400M Revenue Hit?",
-      "weight": 0.52244
+      "weight": 0.367114
     },
     "HD": {
       "articles": 17,
-      "raw_score": 0.514455,
-      "relative": 0.150124,
-      "score": 0.437287,
+      "raw_score": 0.556259,
+      "relative": 0.184088,
+      "score": 0.47282,
       "top_headline": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
-      "weight": 2.233981
+      "weight": 1.717689
     },
     "HEI": {
       "articles": 3,
       "raw_score": 0.629454,
-      "relative": 0.027564,
+      "relative": 0.025995,
       "score": 0.314727,
       "top_headline": "Heico Bullish on Demand Pipeline as Investors Focus on Incremental M&A, RBC Capital Markets Says",
-      "weight": 0.102191
+      "weight": 0.071809
     },
     "HIG": {
       "articles": 3,
       "raw_score": 0.348734,
-      "relative": -0.112796,
+      "relative": -0.114365,
       "score": 0.174367,
       "top_headline": "Raymond James lifts Hartford and Kemper, cuts Chubb in 2027 insurance outlook",
-      "weight": 0.16742
+      "weight": 0.117645
     },
     "HII": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Huntington Ingalls Stock: Is HII Outperforming the Industrial Sector?",
-      "weight": 0.163365
+      "weight": 0.114795
     },
     "HIMS": {
       "articles": 7,
       "raw_score": 0.200996,
-      "relative": -0.146466,
+      "relative": -0.148035,
       "score": 0.140697,
       "top_headline": "What HIMS Stock Needs to Rebound in 2027",
-      "weight": 2.285248
-    },
-    "HLT": {
-      "articles": 2,
-      "raw_score": 0.021104,
-      "relative": -0.278721,
-      "score": 0.008442,
-      "top_headline": "Hilton (HLT) Stock Could Be 46% Above Fair Value On Signia Debut",
-      "weight": 0.013112
+      "weight": 1.605825
     },
     "HON": {
       "articles": 11,
       "raw_score": 0.849659,
-      "relative": 0.380426,
+      "relative": 0.378857,
       "score": 0.667589,
       "top_headline": "HON Gains From Robust Building Automation Segment: What's Ahead?",
-      "weight": 0.445502
+      "weight": 0.313051
     },
     "HOOD": {
       "articles": 1,
       "raw_score": -1.0,
-      "relative": -0.537163,
+      "relative": -0.538732,
       "score": -0.25,
       "top_headline": "Wells Fargo Slashes Coinbase Price Target 39%, Citing Slower Crypto Trading",
-      "weight": 0.002859
+      "weight": 0.002009
     },
     "HPE": {
       "articles": 8,
       "raw_score": 0.766466,
-      "relative": 0.270267,
+      "relative": 0.268698,
       "score": 0.55743,
       "top_headline": "How AI Demand Fueled Earnings Will Impact HPE Stock Investors",
-      "weight": 1.886311
+      "weight": 1.325496
     },
     "HPQ": {
       "articles": 13,
       "raw_score": 0.669481,
-      "relative": 0.25679,
+      "relative": 0.255221,
       "score": 0.543953,
       "top_headline": "Is HP (HPQ) Still Undervalued Based On Future Cash Flow?",
-      "weight": 3.842458
+      "weight": 2.700064
     },
     "HRL": {
       "articles": 3,
       "raw_score": 0.787271,
-      "relative": 0.106473,
+      "relative": 0.104904,
       "score": 0.393636,
       "top_headline": "Can Hormel Foods Sustain Its International Growth Momentum?",
-      "weight": 0.296302
+      "weight": 0.208209
     },
     "HSIC": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Can Henry Schein (HSIC) Stay Undervalued on Current Earnings?",
-      "weight": 0.039504
+      "weight": 0.027759
     },
     "HST": {
       "articles": 6,
       "raw_score": 0.582213,
-      "relative": 0.100979,
+      "relative": 0.09941,
       "score": 0.388142,
       "top_headline": "How Dividend Payouts At Host Hotels & Resorts (HST) Have Changed Its Investment Story",
-      "weight": 0.170829
+      "weight": 0.12004
     },
     "HSY": {
       "articles": 7,
       "raw_score": -0.199961,
-      "relative": -0.427136,
+      "relative": -0.428705,
       "score": -0.139973,
       "top_headline": "Hershey (HSY) Advances While Market Declines: Some Information for Investors",
-      "weight": 0.272735
+      "weight": 0.191649
     },
     "HUBB": {
       "articles": 1,
       "raw_score": 0.534884,
-      "relative": -0.153442,
+      "relative": -0.155011,
       "score": 0.133721,
       "top_headline": "Hubbell (HUBB) Shares Moved, What Is Driving Attention Now?",
-      "weight": 0.361873
+      "weight": 0.254285
     },
     "HUBS": {
       "articles": 2,
       "raw_score": 0.605054,
-      "relative": -0.045142,
+      "relative": -0.04671,
       "score": 0.242022,
       "top_headline": "HubSpot (HUBS) Upgraded to Buy: Here's Why",
-      "weight": 0.110448
+      "weight": 0.077611
     },
     "HUM": {
-      "articles": 6,
-      "raw_score": 0.94477,
-      "relative": 0.342684,
-      "score": 0.629847,
+      "articles": 5,
+      "raw_score": 0.946636,
+      "relative": 0.302915,
+      "score": 0.591647,
       "top_headline": "Is Humana (HUM) Stock Undervalued Right Now?",
-      "weight": 0.714337
+      "weight": 0.496574
     },
     "HWM": {
       "articles": 5,
       "raw_score": 1.0,
-      "relative": 0.337837,
+      "relative": 0.336268,
       "score": 0.625,
       "top_headline": "What Did Howmet Do That RTX Stock Did Not?",
-      "weight": 0.476974
+      "weight": 0.335166
     },
     "IBKR": {
       "articles": 5,
       "raw_score": 0.574377,
-      "relative": 0.071822,
+      "relative": 0.070253,
       "score": 0.358985,
       "top_headline": "Will Interactive Brokers' Product Expansion Boost Revenues in 2027?",
-      "weight": 0.312888
+      "weight": 0.219864
     },
     "IBM": {
-      "articles": 16,
-      "raw_score": 0.577664,
-      "relative": 0.199291,
-      "score": 0.486454,
+      "articles": 15,
+      "raw_score": 0.580497,
+      "relative": 0.195016,
+      "score": 0.483748,
       "top_headline": "Software Is 46% of IBM\u2019s Sales and \u201cAlmost 100% of Operating Profits,\u201d per Stephanie Link. Software Decides IBM\u2019s Multiple",
-      "weight": 0.921813
+      "weight": 0.644002
     },
     "ICE": {
       "articles": 10,
       "raw_score": 0.725022,
-      "relative": 0.270546,
+      "relative": 0.268977,
       "score": 0.557709,
       "top_headline": "Here\u2019s What Supports Intercontinental Exchange (ICE) in Q3",
-      "weight": 1.459611
+      "weight": 1.025657
     },
     "IEX": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "Is IDEX (IEX) Still Reasonable After A 32% Share Price Gain?",
-      "weight": 0.241779
+      "weight": 0.169896
     },
     "IFF": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "International Flavors & Fragrances Stock: Is IFF Outperforming the Basic Materials Sector?",
-      "weight": 0.037867
+      "weight": 0.026609
     },
     "ILMN": {
       "articles": 4,
       "raw_score": 0.972587,
-      "relative": 0.268601,
+      "relative": 0.267032,
       "score": 0.555764,
       "top_headline": "Illumina (ILMN) Following Diatech Expansion Is The Precision Medicine Story Fully Valued",
-      "weight": 0.3511
+      "weight": 0.246715
     },
     "INCY": {
       "articles": 4,
       "raw_score": 0.844857,
-      "relative": 0.195613,
+      "relative": 0.194044,
       "score": 0.482776,
       "top_headline": "Incyte (INCY) Stock Could Be Overvalued After Fresh Trial Wins",
-      "weight": 0.052713
+      "weight": 0.037041
     },
     "INTC": {
-      "articles": 17,
-      "raw_score": 0.397161,
-      "relative": 0.050424,
-      "score": 0.337587,
-      "top_headline": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
-      "weight": 2.776188
+      "articles": 20,
+      "raw_score": 0.383357,
+      "relative": 0.044622,
+      "score": 0.333354,
+      "top_headline": "AI Coding Agents Spend \u201cVery Different Machine Time\u201d on Intel and AMD Chips, per SemiAnalysis. That\u2019s Bad News for Intel",
+      "weight": 2.668547
     },
     "INTU": {
       "articles": 9,
       "raw_score": -0.253692,
-      "relative": -0.477432,
+      "relative": -0.479001,
       "score": -0.190269,
       "top_headline": "What Is The One Risk Every Intuit Investor Should Know?",
-      "weight": 0.437455
+      "weight": 0.307396
     },
     "IONQ": {
       "articles": 3,
       "raw_score": 0.55257,
-      "relative": -0.010878,
+      "relative": -0.012447,
       "score": 0.276285,
       "top_headline": "QBTS vs. IONQ: Why D-Wave Quantum Could Outperform IonQ in 2027",
-      "weight": 0.591255
+      "weight": 0.41547
     },
     "IP": {
       "articles": 5,
       "raw_score": -0.302987,
-      "relative": -0.47653,
+      "relative": -0.478099,
       "score": -0.189367,
       "top_headline": "If You Ran IP, What Would You Do?",
-      "weight": 0.188228
+      "weight": 0.132266
     },
     "IQV": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "IQVIA (IQV) Stock Could Be 28% Undervalued Despite Strong Bookings",
-      "weight": 0.153394
+      "weight": 0.107788
     },
     "IREN": {
       "articles": 13,
       "raw_score": 0.357944,
-      "relative": 0.003666,
+      "relative": 0.002097,
       "score": 0.290829,
       "top_headline": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
-      "weight": 1.768289
+      "weight": 1.242562
     },
     "IRM": {
       "articles": 4,
       "raw_score": 0.611389,
-      "relative": 0.062202,
+      "relative": 0.060633,
       "score": 0.349365,
       "top_headline": "Iron Mountain (IRM) Raises Its Dividend 15% as Data Center Leasing Picks Up",
-      "weight": 0.332679
+      "weight": 0.233771
     },
     "ISRG": {
       "articles": 6,
       "raw_score": 0.506107,
-      "relative": 0.050241,
+      "relative": 0.048672,
       "score": 0.337404,
       "top_headline": "Intuitive Surgical (ISRG), Why Is It Drawing Fresh Attention Now?",
-      "weight": 0.542678
+      "weight": 0.381335
     },
     "ITW": {
       "articles": 2,
       "raw_score": 0.735511,
-      "relative": 0.007041,
+      "relative": 0.005472,
       "score": 0.294204,
       "top_headline": "Illinois Tool Works (ITW) Stock Looks About Right At Today\u2019s Price",
-      "weight": 0.073898
+      "weight": 0.051928
     },
     "IVZ": {
-      "articles": 2,
-      "raw_score": 0.364282,
-      "relative": -0.14145,
-      "score": 0.145713,
+      "articles": 1,
+      "raw_score": 1.0,
+      "relative": -0.038732,
+      "score": 0.25,
       "top_headline": "Invesco Eyes New Growth as November Inflows Hit $25 Billion",
-      "weight": 0.010645
+      "weight": 0.004562
     },
     "J": {
       "articles": 2,
       "raw_score": 0.628214,
-      "relative": -0.035878,
+      "relative": -0.037446,
       "score": 0.251286,
       "top_headline": "Jacobs Solutions (J) Down 4.4% Since Last Earnings Report: Can It Rebound?",
-      "weight": 0.294232
+      "weight": 0.206755
     },
     "JBL": {
       "articles": 11,
       "raw_score": 0.834851,
-      "relative": 0.368791,
+      "relative": 0.367222,
       "score": 0.655954,
       "top_headline": "Jabil (JBL) Stock Still Looks Undervalued Following Its 329% Five Year Run",
-      "weight": 2.859256
+      "weight": 2.009176
     },
     "JCI": {
       "articles": 3,
       "raw_score": 0.847663,
-      "relative": 0.136668,
+      "relative": 0.135099,
       "score": 0.423831,
       "top_headline": "Dutch Heat Pump Win Could Be A Game Changer For Johnson Controls Stock (JCI)",
-      "weight": 0.441054
+      "weight": 0.309925
     },
     "JD": {
       "articles": 4,
       "raw_score": 0.765931,
-      "relative": 0.150512,
+      "relative": 0.148943,
       "score": 0.437675,
       "top_headline": "Is JD.com (JD) a Buy as Wall Street Analysts Look Optimistic?",
-      "weight": 0.147225
+      "weight": 0.103453
     },
     "JKHY": {
       "articles": 3,
       "raw_score": -0.190032,
-      "relative": -0.382179,
+      "relative": -0.383748,
       "score": -0.095016,
       "top_headline": "Jack Henry & Associates (JKHY) Faces A Barclays Downgrade, Is The Stock A Bargain?",
-      "weight": 0.156274
+      "weight": 0.109812
     },
     "JNJ": {
-      "articles": 16,
-      "raw_score": 0.107821,
-      "relative": -0.196367,
-      "score": 0.090797,
+      "articles": 15,
+      "raw_score": 0.107092,
+      "relative": -0.199489,
+      "score": 0.089243,
       "top_headline": "AT&T or Johnson & Johnson: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-      "weight": 1.720382
+      "weight": 1.207911
     },
     "JOBY": {
       "articles": 1,
       "raw_score": -0.75,
-      "relative": -0.474663,
+      "relative": -0.476232,
       "score": -0.1875,
       "top_headline": "Is Joby Aviation (JOBY) Overvalued Even After Its 76% Fall?",
-      "weight": 0.018612
+      "weight": 0.013079
     },
     "JPM": {
       "articles": 44,
-      "raw_score": 0.395695,
-      "relative": 0.083275,
-      "score": 0.370438,
+      "raw_score": 0.493077,
+      "relative": 0.172872,
+      "score": 0.461604,
       "top_headline": "Opinion: The Street Is \u201cMassively Mispricing\u201d Microsoft\u2019s 2027 Growth, per Dan Niles. Time to Buy?",
-      "weight": 3.152415
+      "weight": 2.615494
     },
     "KDP": {
-      "articles": 3,
+      "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.212837,
-      "score": 0.5,
+      "relative": 0.111268,
+      "score": 0.4,
       "top_headline": "Why BTIG Just Became a Keurig Dr Pepper Stock Bull",
-      "weight": 0.046371
+      "weight": 0.031537
     },
     "KEY": {
       "articles": 6,
-      "raw_score": 0.372582,
-      "relative": -0.038775,
-      "score": 0.248388,
-      "top_headline": "KeyCorp (KEY) Stock Looks Below Fair Value On Current Returns",
-      "weight": 0.111623
+      "raw_score": -0.486804,
+      "relative": -0.613268,
+      "score": -0.324536,
+      "top_headline": "A $1,200,000 Portfolio in UDR, Lincoln National and KeyCorp Pays $54,213 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "weight": 0.192007
     },
     "KEYS": {
-      "articles": 3,
+      "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.212837,
-      "score": 0.5,
+      "relative": 0.111268,
+      "score": 0.4,
       "top_headline": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
-      "weight": 0.569291
+      "weight": 0.395604
     },
     "KGC": {
       "articles": 1,
       "raw_score": 0.470588,
-      "relative": -0.169516,
+      "relative": -0.171085,
       "score": 0.117647,
       "top_headline": "Is Kinross Gold Facing Margin Risks From Higher Unit Costs?",
-      "weight": 0.163099
+      "weight": 0.114609
     },
     "KHC": {
-      "articles": 16,
-      "raw_score": 0.063347,
-      "relative": -0.233819,
-      "score": 0.053345,
-      "top_headline": "A $300,000 Portfolio in Pfizer, Plains All American and Kraft Heinz Pays $19,730 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-      "weight": 0.685987
+      "articles": 19,
+      "raw_score": 0.338824,
+      "relative": 0.003889,
+      "score": 0.292621,
+      "top_headline": "What Is Behind Kraft Heinz (KHC) Stock's Latest Move?",
+      "weight": 1.54834
     },
     "KIM": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Kimco Realty Stock: Is KIM Outperforming the Real Estate Sector?",
-      "weight": 0.216826
+      "weight": 0.152362
     },
     "KKR": {
       "articles": 2,
       "raw_score": 0.1227,
-      "relative": -0.238083,
+      "relative": -0.239652,
       "score": 0.04908,
       "top_headline": "KKR Says Private Credit Faces Its Biggest Test Yet, But Not a Breaking Point",
-      "weight": 0.236079
+      "weight": 0.165891
     },
     "KLAC": {
-      "articles": 13,
-      "raw_score": 0.753215,
-      "relative": 0.324824,
-      "score": 0.611987,
+      "articles": 11,
+      "raw_score": 0.752324,
+      "relative": 0.30238,
+      "score": 0.591112,
       "top_headline": "Applied Materials Is Up 16% in 2026 Despite a 60% Slide Since June: Take Profits, or Buy More?",
-      "weight": 1.78055
+      "weight": 1.246679
     },
     "KLIC": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "KLIC Rides on Solid AI & Packaging Demand: Time to Buy the Stock?",
-      "weight": 0.029935
+      "weight": 0.021035
     },
     "KMB": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "KMB vs. CHD: Which Consumer Staple Stock Offers Better Growth Prospects?",
-      "weight": 0.220576
+      "weight": 0.154997
     },
     "KMI": {
       "articles": 4,
       "raw_score": 0.718104,
-      "relative": 0.123182,
+      "relative": 0.121613,
       "score": 0.410345,
       "top_headline": "Kinder Morgan\u2019s gas projects give UBS reason to look beyond 2030",
-      "weight": 0.081382
+      "weight": 0.057187
     },
     "KMX": {
       "articles": 5,
       "raw_score": 0.568365,
-      "relative": 0.068065,
+      "relative": 0.066496,
       "score": 0.355228,
       "top_headline": "Retail Therapy \u2014 Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOOF, STLA, LEN Stocks Lead The Declines",
-      "weight": 0.328411
+      "weight": 0.230772
     },
     "KO": {
-      "articles": 24,
-      "raw_score": 0.677474,
-      "relative": 0.315036,
-      "score": 0.602199,
-      "top_headline": "How Raised Earnings Outlook At Coca Cola Stock Has Changed Its Investment Story",
-      "weight": 2.324519
+      "articles": 25,
+      "raw_score": 0.578272,
+      "relative": 0.227582,
+      "score": 0.516314,
+      "top_headline": "Coca-Cola's Dividend Yield Is Near Its Lowest Since 2008. Here's the Annual Return I Expect Over the Next Decade.",
+      "weight": 2.476852
     },
     "KR": {
       "articles": 5,
       "raw_score": 0.693541,
-      "relative": 0.1463,
+      "relative": 0.144731,
       "score": 0.433463,
       "top_headline": "Zacks Industry Outlook Highlights Walmart and Kroger",
-      "weight": 0.279635
+      "weight": 0.196497
     },
     "KRYS": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Krystal Biotech Reports Improvements in Hailey-Hailey Disease Lesions in Early-Stage KB111 Study",
-      "weight": 0.00491
+      "weight": 0.00345
     },
     "KTOS": {
       "articles": 5,
       "raw_score": -0.141864,
-      "relative": -0.375828,
+      "relative": -0.377397,
       "score": -0.088665,
       "top_headline": "Position Exited in Kratos Defense (KTOS) Amid Heavy Reinvestment and Delayed Cash Flow Conversion",
-      "weight": 0.530597
+      "weight": 0.372846
     },
     "KVUE": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Kenvue (KVUE) Stock Looks Undervalued Based On Future Cash Flow",
-      "weight": 0.080011
+      "weight": 0.056223
     },
     "L": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Loews (L) Stock May Be Fully Priced As Excess Returns Stay Modest",
-      "weight": 0.344481
+      "weight": 0.242064
     },
     "LDOS": {
       "articles": 4,
       "raw_score": 0.134045,
-      "relative": -0.210566,
+      "relative": -0.212135,
       "score": 0.076597,
       "top_headline": "Leidos Holdings (LDOS) Supports Missile Tests, Is The Stock Still Cheap?",
-      "weight": 0.081461
+      "weight": 0.057242
     },
     "LEN": {
       "articles": 6,
       "raw_score": -0.783641,
-      "relative": -0.80959,
+      "relative": -0.811159,
       "score": -0.522427,
       "top_headline": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
-      "weight": 1.036214
+      "weight": 0.728139
     },
     "LH": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Labcorp Holdings Stock: Is LH Outperforming the Health Care Sector?",
-      "weight": 0.086419
+      "weight": 0.060726
     },
     "LHX": {
       "articles": 6,
       "raw_score": 0.746838,
-      "relative": 0.210729,
+      "relative": 0.20916,
       "score": 0.497892,
       "top_headline": "L3Harris (LHX) Stock Could Be 36% Undervalued After $6b Contract Extension",
-      "weight": 0.646001
+      "weight": 0.45394
     },
     "LII": {
       "articles": 1,
       "raw_score": 0.722222,
-      "relative": -0.106608,
+      "relative": -0.108177,
       "score": 0.180556,
       "top_headline": "What Is Drawing Fresh Attention To Lennox International (LII)?",
-      "weight": 0.519132
+      "weight": 0.36479
     },
     "LIN": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "Air Products and Linde Have Paid Dividends for Decades. Here\u2019s How Much Retirees Need to Collect $833 a Month",
-      "weight": 0.046881
+      "weight": 0.032943
     },
     "LITE": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Ciena vs. Lumentum: Which Optical Networking Stock Is the Better Buy?",
-      "weight": 0.562182
+      "weight": 0.395041
     },
     "LKQ": {
       "articles": 1,
       "raw_score": 0.42029,
-      "relative": -0.182091,
+      "relative": -0.18366,
       "score": 0.105072,
       "top_headline": "LKQ (LKQ) Stock Could Be A Bargain Based On Earnings",
-      "weight": 0.056689
+      "weight": 0.039835
     },
     "LLY": {
-      "articles": 21,
-      "raw_score": 0.658846,
-      "relative": 0.289327,
-      "score": 0.576491,
+      "articles": 20,
+      "raw_score": 0.706344,
+      "relative": 0.32548,
+      "score": 0.614212,
       "top_headline": "Beyond the Santa Rally: 4 Large-Cap Stocks for the Long Term",
-      "weight": 1.680935
+      "weight": 1.37223
     },
     "LMT": {
       "articles": 15,
-      "raw_score": 0.604409,
-      "relative": 0.216511,
-      "score": 0.503674,
+      "raw_score": 0.354363,
+      "relative": 0.00657,
+      "score": 0.295303,
       "top_headline": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
-      "weight": 1.302716
+      "weight": 1.402653
     },
     "LNG": {
-      "articles": 5,
-      "raw_score": -0.003816,
-      "relative": -0.289548,
-      "score": -0.002385,
-      "top_headline": "Cheniere Energy Stock In Focus As LNG Infrastructure Replaces Vulnerable Oil Routes",
-      "weight": 0.674526
+      "articles": 6,
+      "raw_score": 0.237686,
+      "relative": -0.130275,
+      "score": 0.158457,
+      "top_headline": "Bessent: EU\u2019s Russian LNG Ban Means \u201cSupply From the USA.\u201d Exxon and Chevron Stand to Gain",
+      "weight": 0.624143
     },
     "LNT": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Alliant Energy (LNT) Stock May Be Near Fair Value On Dividends",
-      "weight": 0.553827
+      "weight": 0.38917
     },
     "LOW": {
       "articles": 6,
       "raw_score": 0.708094,
-      "relative": 0.184899,
+      "relative": 0.18333,
       "score": 0.472062,
       "top_headline": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
-      "weight": 1.09122
+      "weight": 0.766792
     },
     "LRCX": {
       "articles": 21,
       "raw_score": 0.255375,
-      "relative": -0.06371,
+      "relative": -0.065279,
       "score": 0.223453,
       "top_headline": "Foundry Sales Reach a Record at Lam Research: Can Momentum Sustain?",
-      "weight": 3.366368
+      "weight": 2.365519
     },
     "LSCC": {
       "articles": 4,
-      "raw_score": 0.805084,
-      "relative": 0.172885,
-      "score": 0.460048,
-      "top_headline": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
-      "weight": 0.068843
+      "raw_score": 0.993478,
+      "relative": 0.27897,
+      "score": 0.567702,
+      "top_headline": "Is Lattice Semiconductor (LSCC) Expensive On AI Optimism And A 14% Overvalued View?",
+      "weight": 1.445766
     },
     "LULU": {
-      "articles": 13,
-      "raw_score": 0.180724,
-      "relative": -0.140325,
-      "score": 0.146838,
+      "articles": 12,
+      "raw_score": 0.186628,
+      "relative": -0.13943,
+      "score": 0.149302,
       "top_headline": "FIGS Is Up 102% in 2026 as \u201cDemand Is Far Outstripping Our Supply\u201d",
-      "weight": 1.484905
+      "weight": 1.037592
     },
     "LUNR": {
       "articles": 4,
       "raw_score": 0.634813,
-      "relative": 0.075587,
+      "relative": 0.074018,
       "score": 0.36275,
       "top_headline": "Intuitive Machines (LUNR) Following Space Sector Rally Is The Stock Already Fully Valued",
-      "weight": 0.480921
+      "weight": 0.337939
     },
     "LVS": {
       "articles": 2,
       "raw_score": -0.232787,
-      "relative": -0.380278,
+      "relative": -0.381847,
       "score": -0.093115,
       "top_headline": "Buy the Dip? Las Vegas Sands Is Down 44% and Raising Its Dividend 20%",
-      "weight": 0.380468
+      "weight": 0.267352
     },
     "LYB": {
       "articles": 2,
       "raw_score": -0.161484,
-      "relative": -0.351757,
+      "relative": -0.353326,
       "score": -0.064594,
       "top_headline": "Strait of Hormuz Closures and Polymer Price Volatility Lifted LyondellBasell (LYB) in Q3",
-      "weight": 0.020864
+      "weight": 0.014661
     },
     "LYFT": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Is Lyft (LYFT) a Great Value Stock Right Now?",
-      "weight": 0.324462
+      "weight": 0.227997
     },
     "M": {
       "articles": 1,
       "raw_score": -0.272727,
-      "relative": -0.355345,
+      "relative": -0.356914,
       "score": -0.068182,
       "top_headline": "Macy's (M) Slips As Its Fair Value Story Faces A Fresh Test",
-      "weight": 0.031522
+      "weight": 0.02215
     },
     "MA": {
-      "articles": 13,
-      "raw_score": 0.388958,
-      "relative": 0.028865,
-      "score": 0.316028,
-      "top_headline": "What Mastercard (MA) Doubters Overlooked",
-      "weight": 1.483667
+      "articles": 14,
+      "raw_score": 0.610193,
+      "relative": 0.21378,
+      "score": 0.502512,
+      "top_headline": "Mastercard Just Raised Its Quarterly Dividend to $1 but Visa Is Growing Its Payout Faster",
+      "weight": 2.630335
     },
     "MANH": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "How Investors Are Reacting To Manhattan Associates (MANH) Rensa Cloud Supply Chain Win",
-      "weight": 0.127234
+      "weight": 0.089407
     },
     "MAR": {
-      "articles": 10,
-      "raw_score": 0.77474,
-      "relative": 0.30879,
-      "score": 0.595954,
+      "articles": 9,
+      "raw_score": 0.771447,
+      "relative": 0.289853,
+      "score": 0.578585,
       "top_headline": "The Zacks Analyst Blog Highlights Marriott International, Hyatt Hotels and Wyndham Hotels & Resorts",
-      "weight": 0.357608
+      "weight": 0.247668
     },
     "MARA": {
-      "articles": 9,
-      "raw_score": -0.516529,
-      "relative": -0.67456,
-      "score": -0.387397,
+      "articles": 8,
+      "raw_score": -0.515682,
+      "relative": -0.663773,
+      "score": -0.375041,
       "top_headline": "MARA Sinks 9%, CleanSpark Down 7% as Bitcoin Slides Below $45,000: \u201cThe Crypto Ice Age\u201d",
-      "weight": 0.791776
+      "weight": 0.555401
     },
     "MAS": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "What Masco (MAS)'s Portfolio Reshuffle Means For Shareholders",
-      "weight": 0.42508
+      "weight": 0.2987
     },
     "MCD": {
-      "articles": 11,
-      "raw_score": 0.518351,
-      "relative": 0.120113,
-      "score": 0.407276,
-      "top_headline": "Can McDonald's Quarter Pounder Innovation Drive More Sales in 2027?",
-      "weight": 0.553858
+      "articles": 12,
+      "raw_score": 0.660807,
+      "relative": 0.239913,
+      "score": 0.528645,
+      "top_headline": "The Ultimate Dividend Growth Stock for Investors in Their 30s",
+      "weight": 0.971016
     },
     "MCHP": {
-      "articles": 4,
-      "raw_score": 0.510667,
-      "relative": 0.004646,
-      "score": 0.291809,
+      "articles": 1,
+      "raw_score": 0.813953,
+      "relative": -0.085244,
+      "score": 0.203488,
       "top_headline": "Microchip Technology (MCHP) Sold Off Despite Normalizing Inventories and Strong Demand Recovery",
-      "weight": 0.037308
+      "weight": 0.010508
     },
     "MCK": {
       "articles": 3,
       "raw_score": 0.948293,
-      "relative": 0.186983,
+      "relative": 0.185414,
       "score": 0.474147,
       "top_headline": "McKesson (MCK) Gains As Market Dips: What You Should Know",
-      "weight": 0.059216
+      "weight": 0.041611
     },
     "MCO": {
       "articles": 2,
       "raw_score": 0.570519,
-      "relative": -0.058955,
+      "relative": -0.060524,
       "score": 0.228208,
       "top_headline": "Is Moody's (MCO) Priced For A Premium Or A Discount?",
-      "weight": 0.020225
+      "weight": 0.014212
     },
     "MDB": {
       "articles": 7,
       "raw_score": 0.154447,
-      "relative": -0.17905,
+      "relative": -0.180619,
       "score": 0.108113,
       "top_headline": "MongoDB Gains Large Enterprise Customers: Can It Sustain Growth?",
-      "weight": 0.871461
+      "weight": 0.612369
     },
     "MDLZ": {
       "articles": 6,
       "raw_score": 0.913868,
-      "relative": 0.322082,
+      "relative": 0.320513,
       "score": 0.609245,
       "top_headline": "Can Mondelez International (MDLZ) Stay Below Fair Value After 21% Gain?",
-      "weight": 1.116279
+      "weight": 0.784401
     },
     "MDT": {
-      "articles": 11,
-      "raw_score": 0.524933,
-      "relative": 0.125284,
-      "score": 0.412448,
+      "articles": 9,
+      "raw_score": 0.524486,
+      "relative": 0.104632,
+      "score": 0.393364,
       "top_headline": "Why Medtronic (MDT) Is Back In The Spotlight",
-      "weight": 0.799574
+      "weight": 0.55643
     },
     "MELI": {
       "articles": 6,
       "raw_score": 0.780231,
-      "relative": 0.232991,
+      "relative": 0.231422,
       "score": 0.520154,
       "top_headline": "WMT vs. MELI: Which Retail Stock Offers Better Growth Prospects?",
-      "weight": 0.58354
+      "weight": 0.410049
     },
     "MET": {
       "articles": 10,
       "raw_score": 0.440224,
-      "relative": 0.05147,
+      "relative": 0.049901,
       "score": 0.338633,
       "top_headline": "What Is MetLife (MET) Changing With Its AI And Leadership Reshuffle?",
-      "weight": 0.269294
+      "weight": 0.18923
     },
     "META": {
-      "articles": 39,
-      "raw_score": 0.28104,
-      "relative": -0.026198,
-      "score": 0.260966,
-      "top_headline": "Meta Platforms Is Up by 23% in 1 Month. Is It Still a Buy?",
-      "weight": 2.956538
+      "articles": 36,
+      "raw_score": 0.331894,
+      "relative": 0.017632,
+      "score": 0.306364,
+      "top_headline": "Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030",
+      "weight": 2.714094
     },
     "MGM": {
       "articles": 2,
       "raw_score": -0.06808,
-      "relative": -0.314395,
+      "relative": -0.315964,
       "score": -0.027232,
       "top_headline": "Is MGM Resorts Stock Underperforming the Dow?",
-      "weight": 0.118037
+      "weight": 0.082944
     },
     "MKC": {
-      "articles": 1,
-      "raw_score": -0.090909,
-      "relative": -0.30989,
-      "score": -0.022727,
-      "top_headline": "McCormick & Company Stock: Is MKC Underperforming the Consumer Staples Sector?",
-      "weight": 0.013267
+      "articles": 3,
+      "raw_score": -0.015328,
+      "relative": -0.296396,
+      "score": -0.007664,
+      "top_headline": "Why McCormick (MKC) Is Getting Attention Today",
+      "weight": 0.823573
     },
     "MKTX": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "MarketAxess (MKTX) Stock May Be Above Fair Value As Buyout Closes",
-      "weight": 0.100899
+      "weight": 0.070901
     },
     "MMM": {
       "articles": 5,
       "raw_score": 1.0,
-      "relative": 0.337837,
+      "relative": 0.336268,
       "score": 0.625,
       "top_headline": "3M (MMM), What Is Behind The Fresh Attention Now?",
-      "weight": 0.64217
+      "weight": 0.451248
     },
     "MO": {
       "articles": 22,
       "raw_score": 0.804327,
-      "relative": 0.420645,
+      "relative": 0.419076,
       "score": 0.707808,
       "top_headline": "Altria or Crescent Energy: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
-      "weight": 1.631784
+      "weight": 1.146642
     },
     "MP": {
       "articles": 8,
       "raw_score": 0.468722,
-      "relative": 0.053725,
+      "relative": 0.052156,
       "score": 0.340889,
       "top_headline": "Why MP Materials Stock Soared Nearly 20% This Week",
-      "weight": 1.186546
+      "weight": 0.833776
     },
     "MPC": {
-      "articles": 6,
-      "raw_score": 0.323054,
-      "relative": -0.071794,
-      "score": 0.215369,
+      "articles": 4,
+      "raw_score": 0.328855,
+      "relative": -0.100815,
+      "score": 0.187917,
       "top_headline": "Marathon Petroleum (MPC) Stock Gets Fair Value Trim As Analysts Turn More Cautious",
-      "weight": 0.575601
+      "weight": 0.390993
     },
     "MPWR": {
       "articles": 3,
       "raw_score": 0.956271,
-      "relative": 0.190973,
+      "relative": 0.189404,
       "score": 0.478136,
       "top_headline": "Monolithic Power Systems Tops $1 Billion in Q3 Sales \u2013 a Company First \u2013 All-Time Highs Within Reach",
-      "weight": 0.117769
+      "weight": 0.082755
     },
     "MRK": {
-      "articles": 21,
-      "raw_score": 0.796312,
-      "relative": 0.40961,
-      "score": 0.696773,
-      "top_headline": "Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?",
-      "weight": 2.481971
+      "articles": 25,
+      "raw_score": 0.857127,
+      "relative": 0.47656,
+      "score": 0.765292,
+      "top_headline": "Merck (MRK) Stock Looks Like A Bargain On Cash Flow",
+      "weight": 3.207264
     },
     "MRNA": {
-      "articles": 25,
-      "raw_score": 0.567397,
-      "relative": 0.219442,
-      "score": 0.506605,
+      "articles": 26,
+      "raw_score": 0.600646,
+      "relative": 0.249778,
+      "score": 0.53851,
       "top_headline": "Moderna Is Up 712.9% in 2026 With a June 28 FDA Date Ahead: Take Profits, or Buy More?",
-      "weight": 4.574813
+      "weight": 3.482327
     },
     "MRVL": {
       "articles": 19,
-      "raw_score": 0.698895,
-      "relative": 0.316428,
-      "score": 0.603591,
+      "raw_score": 0.597633,
+      "relative": 0.227406,
+      "score": 0.516138,
       "top_headline": "ALAB's Strong AI Push Fuels Revenue Growth: Can it Beat MRVL & CRDO?",
-      "weight": 3.473446
+      "weight": 2.926824
     },
     "MS": {
-      "articles": 36,
-      "raw_score": 0.01746,
-      "relative": -0.271046,
-      "score": 0.016117,
-      "top_headline": "Lennar Profit Outlook Cut on Weaker 2027 Prices, Deliveries, Morgan Stanley Says",
-      "weight": 1.437008
+      "articles": 37,
+      "raw_score": 0.163181,
+      "relative": -0.13779,
+      "score": 0.150942,
+      "top_headline": "Morgan Stanley Stock and Other Financials Facing the Next Fed Rate Test",
+      "weight": 1.500494
     },
     "MSCI": {
       "articles": 3,
       "raw_score": -0.148617,
-      "relative": -0.361471,
+      "relative": -0.36304,
       "score": -0.074308,
       "top_headline": "With Cap Rate Compression Done, Private Buyers Step Up",
-      "weight": 0.669039
+      "weight": 0.470129
     },
     "MSFT": {
-      "articles": 49,
-      "raw_score": 0.334832,
-      "relative": 0.028352,
-      "score": 0.315515,
+      "articles": 43,
+      "raw_score": 0.516157,
+      "relative": 0.193762,
+      "score": 0.482494,
       "top_headline": "Opinion: The Street Is \u201cMassively Mispricing\u201d Microsoft\u2019s 2027 Growth, per Dan Niles. Time to Buy?",
-      "weight": 3.706504
+      "weight": 3.537115
     },
     "MSI": {
-      "articles": 5,
-      "raw_score": 0.736869,
-      "relative": 0.17338,
-      "score": 0.460543,
+      "articles": 4,
+      "raw_score": 0.710169,
+      "relative": 0.117079,
+      "score": 0.405811,
       "top_headline": "Motorola's Counter-Drone Award Expands Military Growth Prospects",
-      "weight": 0.060125
+      "weight": 0.038357
     },
     "MSTR": {
       "articles": 4,
       "raw_score": 0.285772,
-      "relative": -0.123865,
+      "relative": -0.125434,
       "score": 0.163298,
       "top_headline": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here\u2019s What\u2019s Happening",
-      "weight": 0.835439
+      "weight": 0.587056
     },
     "MTB": {
       "articles": 3,
       "raw_score": 0.742777,
-      "relative": 0.084225,
+      "relative": 0.082656,
       "score": 0.371389,
       "top_headline": "M&T Bank (MTB) Stock May Be 24% Undervalued As Earnings Hold Up",
-      "weight": 0.03089
+      "weight": 0.021706
     },
     "MTCH": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Match Group CFO Says Turnaround Nears Key Test as Tinder User Trends Improve",
-      "weight": 0.006315
+      "weight": 0.004437
     },
     "MU": {
-      "articles": 123,
-      "raw_score": 0.417177,
-      "relative": 0.120081,
-      "score": 0.407244,
-      "top_headline": "The S&P 500\u2019s earnings growth runs through Nvidia and Micron \u2014 for now",
-      "weight": 10.298744
+      "articles": 124,
+      "raw_score": 0.415442,
+      "relative": 0.116896,
+      "score": 0.405628,
+      "top_headline": "Memory Prices Stick Because \u201cDemand Running Ahead of Supply,\u201d per Nick Timiraos. The Fed\u2019s Hikes Aim at Micron\u2019s Margins",
+      "weight": 10.669962
     },
     "NBIX": {
       "articles": 4,
       "raw_score": 0.47825,
-      "relative": -0.013877,
+      "relative": -0.015446,
       "score": 0.273286,
       "top_headline": "Neurocrine Biosciences (NBIX) Stock Still Looks Cheap Following Its 94% Run",
-      "weight": 0.064239
+      "weight": 0.04514
     },
     "NCLH": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Can NCLH's Earlier Booking Push Lift Occupancy and Pricing in 2027?",
-      "weight": 0.014252
+      "weight": 0.010014
     },
     "NDAQ": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Can Nasdaq's Index Business Sustain Its Strong Growth Momentum?",
-      "weight": 0.074125
+      "weight": 0.052087
     },
     "NDSN": {
       "articles": 8,
       "raw_score": 0.979531,
-      "relative": 0.425223,
+      "relative": 0.423654,
       "score": 0.712386,
       "top_headline": "Nordson Gains From Advanced Technology Strength: Can the Momentum Sustain?",
-      "weight": 0.537666
+      "weight": 0.377814
     },
     "NEE": {
-      "articles": 19,
-      "raw_score": 0.813698,
-      "relative": 0.415576,
-      "score": 0.70274,
+      "articles": 18,
+      "raw_score": 0.81335,
+      "relative": 0.408425,
+      "score": 0.697157,
       "top_headline": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
-      "weight": 1.821883
+      "weight": 1.277833
     },
     "NEM": {
       "articles": 10,
       "raw_score": 0.558613,
-      "relative": 0.142539,
+      "relative": 0.14097,
       "score": 0.429702,
       "top_headline": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
-      "weight": 2.004501
+      "weight": 1.408546
     },
     "NET": {
-      "articles": 7,
-      "raw_score": 0.549684,
-      "relative": 0.097616,
-      "score": 0.384779,
+      "articles": 6,
+      "raw_score": 0.546798,
+      "relative": 0.0758,
+      "score": 0.364532,
       "top_headline": "Cloudflare (NET) Stock Could Be Overvalued Following Its Record AI Deal",
-      "weight": 0.460202
+      "weight": 0.321321
     },
     "NFLX": {
-      "articles": 26,
-      "raw_score": 0.215197,
-      "relative": -0.094228,
-      "score": 0.192936,
-      "top_headline": "What Can Make Netflix Stock A Buy?",
-      "weight": 2.479733
+      "articles": 24,
+      "raw_score": 0.044512,
+      "relative": -0.249166,
+      "score": 0.039566,
+      "top_headline": "Michael Burry Warns Netflix Could Make a \u201cBig Dumb Deal.\u201d Its Easy Subscriber Growth Is Over, He Says",
+      "weight": 2.355162
     },
     "NI": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "NiSource (NI) Stock May Trade At A Premium On Dividend Value",
-      "weight": 0.622933
+      "weight": 0.43773
     },
     "NKE": {
-      "articles": 42,
-      "raw_score": -0.085731,
-      "relative": -0.367179,
-      "score": -0.080016,
-      "top_headline": "Nike or Nexstar Media: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
-      "weight": 3.293899
+      "articles": 43,
+      "raw_score": 0.081274,
+      "relative": -0.212758,
+      "score": 0.075974,
+      "top_headline": "Kimberly-Clark or Nike: Only One Gets My Dividend Dollars for the Next 20 Years",
+      "weight": 3.275698
     },
     "NOC": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "3 Defense Stocks for 2027 as Investors Assess New Military Spending",
-      "weight": 0.109732
+      "weight": 0.077108
     },
     "NOW": {
       "articles": 21,
-      "raw_score": 0.17919,
-      "relative": -0.130372,
-      "score": 0.156791,
-      "top_headline": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
-      "weight": 2.247701
+      "raw_score": 0.352884,
+      "relative": 0.020041,
+      "score": 0.308773,
+      "top_headline": "What Does ServiceNow (NOW) Gain From Its Largest EmployeeWorks Rollout Yet?",
+      "weight": 2.003382
     },
     "NRG": {
       "articles": 5,
       "raw_score": 0.235335,
-      "relative": -0.140079,
+      "relative": -0.141648,
       "score": 0.147084,
       "top_headline": "Does Customer Data Breach Change The Bull Case For NRG Energy (NRG)?",
-      "weight": 0.429673
+      "weight": 0.301928
     },
     "NSC": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "Norfolk Southern (NSC) Upgraded to Buy: What Does It Mean for the Stock?",
-      "weight": 0.038322
+      "weight": 0.026928
     },
     "NTAP": {
-      "articles": 6,
-      "raw_score": 0.988978,
-      "relative": 0.372156,
-      "score": 0.659319,
+      "articles": 4,
+      "raw_score": 0.988398,
+      "relative": 0.276067,
+      "score": 0.564799,
       "top_headline": "Earnings Estimates Rising for NetApp (NTAP): Will It Gain?",
-      "weight": 0.371347
+      "weight": 0.24789
     },
     "NTRS": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Is ETF Expansion Altering The Investment Case For Northern Trust (NTRS)?",
-      "weight": 0.016887
+      "weight": 0.011867
     },
     "NU": {
-      "articles": 6,
-      "raw_score": 0.592796,
-      "relative": 0.108034,
-      "score": 0.395197,
-      "top_headline": "Nu Holdings (NU) Stock May Be An 11% Bargain On Excess Returns",
-      "weight": 1.197629
+      "articles": 7,
+      "raw_score": 0.717126,
+      "relative": 0.213256,
+      "score": 0.501988,
+      "top_headline": "Nu Holdings (NU) Approved a New Buyback. What\u2019s the Objection?",
+      "weight": 1.211451
     },
     "NUE": {
       "articles": 11,
       "raw_score": 0.795748,
-      "relative": 0.338068,
+      "relative": 0.336499,
       "score": 0.625231,
       "top_headline": "Nucor (NUE) Is In Focus Again, What Is The Market Watching?",
-      "weight": 1.782747
+      "weight": 1.252722
     },
     "NVDA": {
-      "articles": 185,
-      "raw_score": 0.254618,
-      "relative": -0.036608,
-      "score": 0.250555,
-      "top_headline": "The S&P 500\u2019s earnings growth runs through Nvidia and Micron \u2014 for now",
-      "weight": 16.82912
+      "articles": 170,
+      "raw_score": 0.297493,
+      "relative": 0.003602,
+      "score": 0.292334,
+      "top_headline": "\u201cIt\u2019s Time to Move On\u201d From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia?",
+      "weight": 13.547199
     },
     "NVR": {
       "articles": 3,
       "raw_score": -0.508907,
-      "relative": -0.541617,
+      "relative": -0.543186,
       "score": -0.254454,
       "top_headline": "Bear of the Day: NVR (NVR)",
-      "weight": 0.22793
+      "weight": 0.160164
     },
     "NVTS": {
       "articles": 4,
       "raw_score": -0.00564,
-      "relative": -0.290386,
+      "relative": -0.291955,
       "score": -0.003223,
       "top_headline": "Navitas Semiconductor (NVTS) Stock Sees Modest Fair Value Cut As Analysts Split On AI Power",
-      "weight": 0.132902
+      "weight": 0.093389
     },
     "NWSA": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Is News Corporation Stock Underperforming the Nasdaq?",
-      "weight": 0.037893
+      "weight": 0.026627
     },
     "NXPI": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Brokers Suggest Investing in NXP (NXPI): Read This Before Placing a Bet",
-      "weight": 0.006908
+      "weight": 0.004854
     },
     "O": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Realty Income (O) Could Be 4% Undervalued As It Plans Its UPREIT Shift",
-      "weight": 0.093803
+      "weight": 0.065915
     },
     "OKLO": {
-      "articles": 6,
-      "raw_score": 0.09948,
-      "relative": -0.220843,
-      "score": 0.06632,
-      "top_headline": "\u201cThe New American Nuclear Renaissance Is Here\u201d: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
-      "weight": 0.411592
+      "articles": 7,
+      "raw_score": 0.392677,
+      "relative": -0.013858,
+      "score": 0.274874,
+      "top_headline": "What Oklo (OKLO)'s Isotope Supply Plan Means For Shareholders",
+      "weight": 0.42885
     },
     "OKTA": {
       "articles": 3,
       "raw_score": 0.875836,
-      "relative": 0.150755,
+      "relative": 0.149186,
       "score": 0.437918,
       "top_headline": "Okta (OKTA) Stock Could Be 19% Overvalued Despite Post Quantum Security Push",
-      "weight": 0.232051
+      "weight": 0.16306
     },
     "OLLI": {
       "articles": 2,
       "raw_score": -1.0,
-      "relative": -0.687163,
+      "relative": -0.688732,
       "score": -0.4,
       "top_headline": "3 Consumer Staple Stocks for 2027 as Sticky Inflation Tests Spending",
-      "weight": 0.091533
+      "weight": 0.064319
     },
     "ONON": {
       "articles": 5,
       "raw_score": 0.480995,
-      "relative": 0.013459,
+      "relative": 0.01189,
       "score": 0.300622,
       "top_headline": "On Holding (ONON) Could Be 63% Undervalued Following Its Spinnova Fiber Project",
-      "weight": 0.095326
+      "weight": 0.066985
     },
     "ONTO": {
       "articles": 2,
       "raw_score": 0.844258,
-      "relative": 0.05054,
+      "relative": 0.048971,
       "score": 0.337703,
       "top_headline": "Onto Innovation Backlog Hits $1.5 Billion as Chip Tool Demand Fuels Growth Plans",
-      "weight": 0.08138
+      "weight": 0.057185
     },
     "ORCL": {
-      "articles": 53,
-      "raw_score": 0.232302,
-      "relative": -0.067306,
-      "score": 0.219857,
-      "top_headline": "Big Tech\u2019s Buybacks Have Collapsed This Year. That Cash Is \u201cFlowing Into the Microns,\u201d per Josh Brown",
-      "weight": 3.320791
+      "articles": 51,
+      "raw_score": 0.029652,
+      "relative": -0.260727,
+      "score": 0.028005,
+      "top_headline": "Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped \u2014 He'd Bet On Crypto And Gold For 5x Returns",
+      "weight": 3.295932
     },
     "ORLY": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "3 Auto Parts Stocks for 2027 as Drivers Keep Old Vehicles on the Road",
-      "weight": 0.002493
+      "weight": 0.001752
     },
     "OSCR": {
       "articles": 4,
       "raw_score": 1.0,
-      "relative": 0.284265,
+      "relative": 0.282696,
       "score": 0.571429,
       "top_headline": "Is Oscar Health (OSCR) Stock Undervalued Right Now?",
-      "weight": 0.366011
+      "weight": 0.257193
     },
     "OTIS": {
       "articles": 2,
       "raw_score": -0.81617,
-      "relative": -0.613631,
+      "relative": -0.6152,
       "score": -0.326468,
       "top_headline": "Otis (OTIS) Stock Could Be 31% Undervalued On Service Cash Flows",
-      "weight": 0.066664
+      "weight": 0.046845
     },
     "OWL": {
       "articles": 2,
       "raw_score": -0.084185,
-      "relative": -0.320837,
+      "relative": -0.322406,
       "score": -0.033674,
       "top_headline": "Blue Owl Capital (OWL) Stock May Be Fully Priced On Valuation Lawsuit",
-      "weight": 0.619818
+      "weight": 0.435541
     },
     "OXY": {
       "articles": 10,
       "raw_score": 0.624898,
-      "relative": 0.193528,
+      "relative": 0.191959,
       "score": 0.480691,
       "top_headline": "Occidental Petroleum Stock is Up - How to Play OXY's Rebound",
-      "weight": 1.306044
+      "weight": 0.917747
     },
     "PANW": {
-      "articles": 19,
-      "raw_score": 0.778186,
-      "relative": 0.384906,
-      "score": 0.672069,
+      "articles": 18,
+      "raw_score": 0.777906,
+      "relative": 0.378045,
+      "score": 0.666777,
       "top_headline": "Sales, Earnings Gains Push Palo Alto Shares Higher \u2013 Up 170% YTD",
-      "weight": 2.550174
+      "weight": 1.786964
     },
     "PARA": {
       "articles": 1,
       "raw_score": -1.0,
-      "relative": -0.537163,
+      "relative": -0.538732,
       "score": -0.25,
       "top_headline": "Moderna\u2019s Experimental mRNA Treatment Slashes Hospitalizations In Rare Metabolic Disorder",
-      "weight": 0.083171
+      "weight": 0.058444
     },
     "PATH": {
       "articles": 1,
       "raw_score": -0.6,
-      "relative": -0.437163,
+      "relative": -0.438732,
       "score": -0.15,
       "top_headline": "Can PATH Stock Bounce 30% After This Drop?",
-      "weight": 0.018865
+      "weight": 0.013256
     },
     "PAYX": {
       "articles": 8,
       "raw_score": 0.750366,
-      "relative": 0.258558,
+      "relative": 0.256989,
       "score": 0.545721,
       "top_headline": "Paychex Q2 Earnings Call Highlights PEO Growth and AI Adoption",
-      "weight": 0.753143
+      "weight": 0.529228
     },
     "PCAR": {
       "articles": 2,
       "raw_score": -1.0,
-      "relative": -0.687163,
+      "relative": -0.688732,
       "score": -0.4,
       "top_headline": "Paccar (PCAR) Increases Despite Market Slip: Here's What You Need to Know",
-      "weight": 0.048246
+      "weight": 0.033902
     },
     "PCG": {
       "articles": 5,
       "raw_score": 0.035145,
-      "relative": -0.265198,
+      "relative": -0.266767,
       "score": 0.021965,
       "top_headline": "Is Half-Price PCG Stock A Real Bargain?",
-      "weight": 0.163129
+      "weight": 0.11463
     },
     "PDD": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Is It Worth Investing in PDD Holdings Inc. Sponsored ADR (PDD) Based on Wall Street's Bullish Views?",
-      "weight": 0.078155
+      "weight": 0.054919
     },
     "PEP": {
       "articles": 17,
-      "raw_score": 0.373059,
-      "relative": 0.029937,
-      "score": 0.3171,
+      "raw_score": 0.304545,
+      "relative": -0.029868,
+      "score": 0.258864,
       "top_headline": "Better Dividend Stock: McCormick vs. PepsiCo",
-      "weight": 1.712805
+      "weight": 1.490454
     },
     "PFE": {
       "articles": 20,
       "raw_score": -0.352525,
-      "relative": -0.593707,
+      "relative": -0.595276,
       "score": -0.306544,
       "top_headline": "Medicus Pharma (MDCX) Stock Fair Value Falls After Mixed Analyst Target Cuts",
-      "weight": 1.769843
+      "weight": 1.243654
     },
     "PFG": {
       "articles": 2,
       "raw_score": 0.552142,
-      "relative": -0.066307,
+      "relative": -0.067875,
       "score": 0.220857,
       "top_headline": "Principal Financial Group (PFG) Stock Still Looks Undervalued After Its 64% Run",
-      "weight": 0.757905
+      "weight": 0.532574
     },
     "PG": {
       "articles": 21,
-      "raw_score": 0.751422,
-      "relative": 0.370331,
-      "score": 0.657494,
+      "raw_score": 0.771722,
+      "relative": 0.386524,
+      "score": 0.675256,
       "top_headline": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
-      "weight": 2.585549
+      "weight": 1.965246
     },
     "PGR": {
       "articles": 6,
       "raw_score": 0.198381,
-      "relative": -0.154909,
+      "relative": -0.156478,
       "score": 0.132254,
       "top_headline": "Progressive (PGR) Raises Regular Quarterly Dividend 150%",
-      "weight": 0.187962
+      "weight": 0.132079
     },
     "PH": {
       "articles": 4,
       "raw_score": -0.643167,
-      "relative": -0.654687,
+      "relative": -0.656256,
       "score": -0.367524,
       "top_headline": "3 Manufacturing Stocks for 2027 as Tariffs Reshape U.S. Supply Chains",
-      "weight": 0.172979
+      "weight": 0.121551
     },
     "PHM": {
       "articles": 2,
       "raw_score": -1.0,
-      "relative": -0.687163,
+      "relative": -0.688732,
       "score": -0.4,
       "top_headline": "LEN, DHI, PHM Stock In Focus: US Homebuilder Lennar Set For Worst Year Since 2008, While Most Real Estate Stocks Tumble Amid Sales Lull",
-      "weight": 0.126521
+      "weight": 0.088905
     },
     "PINS": {
       "articles": 6,
       "raw_score": 0.615118,
-      "relative": 0.122915,
+      "relative": 0.121346,
       "score": 0.410078,
       "top_headline": "Pinterest (PINS) Just Gave Investors Something To Think About",
-      "weight": 1.363207
+      "weight": 0.957915
     },
     "PKG": {
       "articles": 3,
       "raw_score": 0.23215,
-      "relative": -0.171088,
+      "relative": -0.172657,
       "score": 0.116075,
       "top_headline": "Packaging Corp (PKG) Stock Still Looks Cheap Following Its 97% Run",
-      "weight": 0.274281
+      "weight": 0.192735
     },
     "PL": {
       "articles": 7,
       "raw_score": 0.791677,
-      "relative": 0.267011,
+      "relative": 0.265442,
       "score": 0.554174,
       "top_headline": "Planet Labs (PL) Stock Looks Fully Valued On Future Cash Flow",
-      "weight": 0.302144
+      "weight": 0.212314
     },
     "PLD": {
       "articles": 4,
       "raw_score": 0.937936,
-      "relative": 0.248801,
+      "relative": 0.247232,
       "score": 0.535964,
       "top_headline": "The Zacks Analyst Blog Highlights Prologis, STAG Industrial and Americold Realty Trust",
-      "weight": 0.213559
+      "weight": 0.150067
     },
     "PLTR": {
-      "articles": 27,
-      "raw_score": 0.654701,
-      "relative": 0.302068,
-      "score": 0.589231,
+      "articles": 28,
+      "raw_score": 0.657465,
+      "relative": 0.305107,
+      "score": 0.593839,
       "top_headline": "Opinion: The Street Is \u201cMassively Mispricing\u201d Microsoft\u2019s 2027 Growth, per Dan Niles. Time to Buy?",
-      "weight": 3.860134
+      "weight": 3.521598
     },
     "PM": {
       "articles": 4,
       "raw_score": 0.642695,
-      "relative": 0.080091,
+      "relative": 0.078522,
       "score": 0.367254,
       "top_headline": "Altria vs. Philip Morris: Which Stock Should Investors Favor?",
-      "weight": 0.132492
+      "weight": 0.093101
     },
     "PNC": {
       "articles": 9,
       "raw_score": 0.587199,
-      "relative": 0.153236,
+      "relative": 0.151667,
       "score": 0.440399,
       "top_headline": "PNC vs. TFC: Which Regional Bank Stock Looks Better Going Into 2027?",
-      "weight": 0.412883
+      "weight": 0.29013
     },
     "PNR": {
       "articles": 2,
       "raw_score": 0.398239,
-      "relative": -0.127867,
+      "relative": -0.129436,
       "score": 0.159296,
       "top_headline": "Pentair Rewards Shareholders With 5.6% Hike in Quarterly Dividend",
-      "weight": 0.040428
+      "weight": 0.028408
     },
     "PNW": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Can PNW Balance Financial Flexibility With Growing Capital Needs?",
-      "weight": 0.056842
+      "weight": 0.039942
     },
     "PODD": {
       "articles": 4,
       "raw_score": -0.199532,
-      "relative": -0.401181,
+      "relative": -0.40275,
       "score": -0.114018,
       "top_headline": "Insulet (PODD) Stock Gets Fair Value Trim As Analysts Debate Competitive Risks",
-      "weight": 1.623833
+      "weight": 1.141055
     },
     "PPG": {
       "articles": 2,
       "raw_score": 0.507968,
-      "relative": -0.083976,
+      "relative": -0.085545,
       "score": 0.203187,
       "top_headline": "PPG Industries (PPG) Stock May Be 45% Undervalued On Future Cash Flows",
-      "weight": 0.298884
+      "weight": 0.210023
     },
     "PPL": {
       "articles": 4,
       "raw_score": 0.788484,
-      "relative": 0.163399,
+      "relative": 0.16183,
       "score": 0.450562,
       "top_headline": "PPL vs. IDA: Which Utility Stock Has More Long-Term Growth Potential?",
-      "weight": 0.444141
+      "weight": 0.312095
     },
     "PR": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Permian Resources (PR) is Amongst NYSE Names Garnering Hedge Funds\u2019 Attention",
-      "weight": 0.005421
+      "weight": 0.00381
     },
     "PRU": {
-      "articles": 7,
-      "raw_score": 0.898881,
-      "relative": 0.342054,
-      "score": 0.629217,
+      "articles": 8,
+      "raw_score": 0.293653,
+      "relative": -0.075166,
+      "score": 0.213566,
       "top_headline": "Prudential Taps PGIM Expertise to Capture Private Credit Growth",
-      "weight": 0.566086
+      "weight": 0.75977
     },
     "PSX": {
       "articles": 2,
       "raw_score": 0.247038,
-      "relative": -0.188348,
+      "relative": -0.189917,
       "score": 0.098815,
       "top_headline": "Phillips 66 Poised for Margin Gains as Crude Costs Ease",
-      "weight": 0.047832
+      "weight": 0.033611
     },
     "PTC": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Is PTC Stock Outperforming the S&P 500?",
-      "weight": 0.037445
+      "weight": 0.026313
     },
     "PWR": {
       "articles": 7,
       "raw_score": 0.966561,
-      "relative": 0.38943,
+      "relative": 0.387861,
       "score": 0.676593,
       "top_headline": "Quanta Services, Inc. (PWR) Has a $48 Billion Backlog as Demand for Power Infrastructure Surges",
-      "weight": 0.589657
+      "weight": 0.414347
     },
     "PYPL": {
-      "articles": 9,
-      "raw_score": -0.520188,
-      "relative": -0.677304,
-      "score": -0.390141,
+      "articles": 8,
+      "raw_score": -0.522555,
+      "relative": -0.668772,
+      "score": -0.38004,
       "top_headline": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
-      "weight": 1.244612
+      "weight": 0.869784
     },
     "QBTS": {
-      "articles": 3,
-      "raw_score": 0.790895,
-      "relative": 0.108284,
-      "score": 0.395447,
+      "articles": 4,
+      "raw_score": 0.843394,
+      "relative": 0.193208,
+      "score": 0.48194,
       "top_headline": "QBTS vs. IONQ: Why D-Wave Quantum Could Outperform IonQ in 2027",
-      "weight": 0.694708
+      "weight": 0.651817
     },
     "QCOM": {
       "articles": 17,
-      "raw_score": 0.316059,
-      "relative": -0.018513,
-      "score": 0.26865,
+      "raw_score": 0.385254,
+      "relative": 0.038734,
+      "score": 0.327466,
       "top_headline": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-      "weight": 1.837085
+      "weight": 1.436208
     },
     "QS": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "QuantumScape (QS) Stock Looks Fully Valued As Book Value Questions Linger",
-      "weight": 0.010894
+      "weight": 0.007655
     },
     "RBLX": {
-      "articles": 16,
-      "raw_score": 0.190735,
-      "relative": -0.126544,
-      "score": 0.160619,
+      "articles": 14,
+      "raw_score": 0.188093,
+      "relative": -0.133832,
+      "score": 0.1549,
       "top_headline": "What Explains Monday's Move In Roblox Stock?",
-      "weight": 1.019293
+      "weight": 0.713393
     },
     "RCL": {
       "articles": 10,
       "raw_score": 0.691758,
-      "relative": 0.244958,
+      "relative": 0.243389,
       "score": 0.532121,
       "top_headline": "Five Years Ago, Royal Caribbean Was Losing Billions. $1,000 Invested Then Is Worth More Than $4,000 Now",
-      "weight": 0.775335
+      "weight": 0.544821
     },
     "RDDT": {
       "articles": 6,
       "raw_score": 0.400869,
-      "relative": -0.019917,
+      "relative": -0.021486,
       "score": 0.267246,
       "top_headline": "Reddit Gains From Strong User Growth: Can It Outpace PINS & SNAP?",
-      "weight": 0.746778
+      "weight": 0.524755
     },
     "RDW": {
       "articles": 5,
       "raw_score": 0.34383,
-      "relative": -0.072269,
+      "relative": -0.073838,
       "score": 0.214894,
       "top_headline": "SpaceX\u2019s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains \u2013 SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide",
-      "weight": 0.537652
+      "weight": 0.377804
     },
     "REG": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Regulus Resources Inc. (TSX-V: REG) to Raise $3.59 Million in Private Placement",
-      "weight": 0.108161
+      "weight": 0.076004
     },
     "REGN": {
       "articles": 10,
       "raw_score": 0.377444,
-      "relative": 0.003178,
+      "relative": 0.001609,
       "score": 0.290341,
       "top_headline": "Regeneron (REGN) Stock May Be 50% Undervalued On Phase 3 PNH Trial News",
-      "weight": 0.744413
+      "weight": 0.523093
     },
     "RF": {
-      "articles": 2,
+      "articles": 1,
       "raw_score": 1.0,
-      "relative": 0.112837,
-      "score": 0.4,
+      "relative": -0.038732,
+      "score": 0.25,
       "top_headline": "RF's Loan Pipeline Climbs 25% YTD: Can It Fuel 2027 Growth?",
-      "weight": 0.018916
+      "weight": 0.010769
     },
     "RGLD": {
-      "articles": 2,
+      "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.112837,
-      "score": 0.4,
-      "top_headline": "Royal Gold Sees Growth Ahead, Says Market Is Overlooking Its Cash Flow",
-      "weight": 0.018863
+      "relative": 0.211268,
+      "score": 0.5,
+      "top_headline": "Royal Gold (RGLD) Stock May Be Reasonably Priced As Royalty Deal Expands Exposure",
+      "weight": 0.540385
     },
     "RGTI": {
       "articles": 5,
       "raw_score": 0.983195,
-      "relative": 0.327334,
+      "relative": 0.325765,
       "score": 0.614497,
       "top_headline": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
-      "weight": 0.600802
+      "weight": 0.422179
     },
     "RH": {
       "articles": 10,
       "raw_score": -0.276366,
-      "relative": -0.499753,
+      "relative": -0.501322,
       "score": -0.212589,
       "top_headline": "RH (RH) Stock Could Be A Bargain On Cash Flow",
-      "weight": 0.635661
+      "weight": 0.446674
     },
     "RIG": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Transocean (RIG) Stock Looks Above Fair Value As Its 55% Run Continues",
-      "weight": 0.013944
+      "weight": 0.009799
     },
     "RIO": {
       "articles": 9,
       "raw_score": 0.66774,
-      "relative": 0.213642,
+      "relative": 0.212073,
       "score": 0.500805,
       "top_headline": "Rio Tinto (LSE:RIO) Stock Looks Fairly Valued As 74% Five Year Run Continues",
-      "weight": 0.317782
+      "weight": 0.223303
     },
     "RIOT": {
       "articles": 3,
       "raw_score": -0.782868,
-      "relative": -0.678597,
+      "relative": -0.680166,
       "score": -0.391434,
       "top_headline": "KEEL, CIFR, CORZ, GEMI, CLSK, RIOT \u2014 Keefe Bruyette Turns Cautious On Crypto Stocks, Slashes Price Targets As Quantum Fears Cloud 2027 Outlook",
-      "weight": 0.172632
+      "weight": 0.121307
     },
     "RIVN": {
       "articles": 13,
       "raw_score": 0.543841,
-      "relative": 0.154708,
+      "relative": 0.153139,
       "score": 0.441871,
       "top_headline": "Rivian Just Gained 16% in a Month: Take Profits, or Buy More?",
-      "weight": 2.696889
+      "weight": 1.895082
     },
     "RKLB": {
       "articles": 4,
       "raw_score": -0.268376,
-      "relative": -0.440521,
+      "relative": -0.44209,
       "score": -0.153357,
       "top_headline": "Rocket Lab Is Down 26% in a Year. What Will It Take to Get RKLB Stock Back to $75?",
-      "weight": 0.523177
+      "weight": 0.367632
     },
     "RL": {
       "articles": 4,
       "raw_score": 1.0,
-      "relative": 0.284265,
+      "relative": 0.282696,
       "score": 0.571429,
       "top_headline": "Ralph Lauren's Growth Prospects for 2027: Should You Buy or Wait?",
-      "weight": 0.345997
+      "weight": 0.243129
     },
     "RMBS": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Rambus (RMBS) Stock Looks Fully Priced On Its 202% Run",
-      "weight": 0.013948
+      "weight": 0.009801
     },
     "ROIV": {
       "articles": 3,
       "raw_score": -0.253964,
-      "relative": -0.414145,
+      "relative": -0.415714,
       "score": -0.126982,
       "top_headline": "Can Roivant Sciences (ROIV) Justify Its Valuation After Russell Index Exits?",
-      "weight": 0.128681
+      "weight": 0.090423
     },
     "ROK": {
       "articles": 3,
       "raw_score": -0.24043,
-      "relative": -0.407378,
+      "relative": -0.408947,
       "score": -0.120215,
       "top_headline": "Rockwell Automation\u2019s Improving Earnings Tell Only Half the Story for Jim Cramer",
-      "weight": 0.309428
+      "weight": 0.217432
     },
     "ROL": {
       "articles": 4,
       "raw_score": 0.305031,
-      "relative": -0.11286,
+      "relative": -0.114429,
       "score": 0.174303,
       "top_headline": "Is Rollins (ROL) Expensive Or Undervalued Following Its Recent Rebound?",
-      "weight": 0.326142
+      "weight": 0.229178
     },
     "ROP": {
       "articles": 4,
       "raw_score": 0.508481,
-      "relative": 0.003398,
+      "relative": 0.001829,
       "score": 0.290561,
       "top_headline": "Strength in Technology Enabled Products Drives Roper: Can It Sustain?",
-      "weight": 0.231077
+      "weight": 0.162376
     },
     "ROST": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Ross Stores' Comps Rise 8% in Q3: Can the Momentum Continue?",
-      "weight": 0.242148
+      "weight": 0.170155
     },
     "RRC": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Range Resources (RRC) Stock Could Trade At A Discount To Fair Value",
-      "weight": 0.041822
+      "weight": 0.029388
     },
     "RS": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Is Higher EPS Forecast Altering The Investment Case For Reliance (RS)?",
-      "weight": 0.044158
+      "weight": 0.03103
     },
     "RSG": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Republic Services (RSG) Stock Still Looks Like A Bargain Despite Its 91% Run",
-      "weight": 0.048384
+      "weight": 0.033999
     },
     "RTX": {
       "articles": 9,
       "raw_score": 0.937524,
-      "relative": 0.41598,
+      "relative": 0.414411,
       "score": 0.703143,
       "top_headline": "What Did Howmet Do That RTX Stock Did Not?",
-      "weight": 1.005757
+      "weight": 0.706737
     },
     "RUN": {
       "articles": 1,
       "raw_score": -0.010101,
-      "relative": -0.289688,
+      "relative": -0.291257,
       "score": -0.002525,
       "top_headline": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
-      "weight": 0.120049
+      "weight": 0.084358
     },
     "RVTY": {
       "articles": 2,
       "raw_score": 0.971001,
-      "relative": 0.101237,
+      "relative": 0.099668,
       "score": 0.3884,
       "top_headline": "What Makes Revvity (RVTY) a Strong Momentum Stock: Buy Now?",
-      "weight": 0.466119
+      "weight": 0.327538
     },
     "S": {
       "articles": 6,
       "raw_score": 0.466177,
-      "relative": 0.023622,
+      "relative": 0.022053,
       "score": 0.310785,
       "top_headline": "The Zacks Analyst Blog Highlights Okta, CrowdStrike, SentinelOne and Zscaler",
-      "weight": 0.506483
+      "weight": 0.355901
     },
     "SANM": {
       "articles": 2,
       "raw_score": 0.93054,
-      "relative": 0.085053,
+      "relative": 0.083484,
       "score": 0.372216,
       "top_headline": "Flex vs. Sanmina: Which Electronics Stock is the Better Buy?",
-      "weight": 0.186096
+      "weight": 0.130768
     },
     "SBAC": {
       "articles": 1,
       "raw_score": -0.454545,
-      "relative": -0.4008,
+      "relative": -0.402368,
       "score": -0.113636,
       "top_headline": "SBA Communications (SBAC) Stock Could Be A Bargain Following Its 45% Fall",
-      "weight": 0.037309
+      "weight": 0.026217
     },
     "SBUX": {
       "articles": 17,
       "raw_score": 0.756092,
-      "relative": 0.355515,
+      "relative": 0.353946,
       "score": 0.642678,
       "top_headline": "Starbucks vs. Eastman Chemical: Which Dividend Stock Pays You More in 10 Years?",
-      "weight": 1.98244
+      "weight": 1.393044
     },
     "SCCO": {
       "articles": 8,
       "raw_score": -0.036948,
-      "relative": -0.314035,
+      "relative": -0.315604,
       "score": -0.026871,
       "top_headline": "Southern Copper (SCCO) Soars 4.1%: Is Further Upside Left in the Stock?",
-      "weight": 0.151433
+      "weight": 0.106411
     },
     "SCHW": {
-      "articles": 10,
-      "raw_score": 0.73304,
-      "relative": 0.276714,
-      "score": 0.563877,
+      "articles": 11,
+      "raw_score": 0.288428,
+      "relative": -0.06211,
+      "score": 0.226622,
       "top_headline": "Charles Schwab\u2019s Record Inflows Tell a Different Story Than Its Stock Price",
-      "weight": 1.055933
+      "weight": 1.554407
     },
     "SE": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Wall Street Analysts Think Sea Limited (SE) Is a Good Investment: Is It?",
-      "weight": 0.039077
+      "weight": 0.027459
     },
     "SHAK": {
       "articles": 2,
       "raw_score": 0.005094,
-      "relative": -0.285126,
+      "relative": -0.286695,
       "score": 0.002038,
       "top_headline": "Shake Shack (SHAK) Stock Still Looks Undervalued On Future Cash Flow",
-      "weight": 0.302832
+      "weight": 0.212797
     },
     "SHOP": {
-      "articles": 15,
-      "raw_score": 0.418906,
-      "relative": 0.061925,
-      "score": 0.349089,
-      "top_headline": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
-      "weight": 1.462727
+      "articles": 18,
+      "raw_score": 0.773134,
+      "relative": 0.373954,
+      "score": 0.662686,
+      "top_headline": "Shopify (SHOP), What Is Drawing Fresh Attention To The Stock?",
+      "weight": 2.632724
     },
     "SHW": {
       "articles": 1,
       "raw_score": 0.25,
-      "relative": -0.224663,
+      "relative": -0.226232,
       "score": 0.0625,
       "top_headline": "Why Is Sherwin-Williams Stock Rising Today?",
-      "weight": 0.007445
+      "weight": 0.005231
     },
     "SITM": {
       "articles": 3,
       "raw_score": 0.123416,
-      "relative": -0.225455,
+      "relative": -0.227024,
       "score": 0.061708,
       "top_headline": "SiTime\u2019s 257% Revenue Surge Offers Another Perspective on Jim Cramer\u2019s Valuation Concerns",
-      "weight": 0.75524
+      "weight": 0.530701
     },
     "SJM": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "SJM Up 28.2% Year to Date: How to Play the Stock in 2027?",
-      "weight": 0.025072
+      "weight": 0.017618
     },
     "SLB": {
       "articles": 12,
       "raw_score": 0.522249,
-      "relative": 0.130636,
+      "relative": 0.129067,
       "score": 0.417799,
       "top_headline": "Is SLB (SLB) a Buy as Wall Street Analysts Look Optimistic?",
-      "weight": 0.688322
+      "weight": 0.483679
     },
     "SMCI": {
       "articles": 2,
       "raw_score": 0.945174,
-      "relative": 0.090907,
+      "relative": 0.089338,
       "score": 0.37807,
       "top_headline": "Why Is Super Micro Computer (SMCI) Seeking 1.75 Billion Authorized Shares?",
-      "weight": 0.368304
+      "weight": 0.258804
     },
     "SMR": {
       "articles": 6,
       "raw_score": -0.661266,
-      "relative": -0.728007,
+      "relative": -0.729576,
       "score": -0.440844,
       "top_headline": "NuScale Power (SMR) Dropped, What Is Behind The Latest Attention?",
-      "weight": 0.566775
+      "weight": 0.398268
     },
     "SNA": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Snap On (SNA) Stock May Be 28% Undervalued On Cash Flow",
-      "weight": 0.415352
+      "weight": 0.291865
     },
     "SNOW": {
       "articles": 17,
       "raw_score": 0.611714,
-      "relative": 0.232794,
+      "relative": 0.231225,
       "score": 0.519957,
       "top_headline": "Is Snowflake (SNOW) Undervalued As AI Adoption And Earnings Estimates Improve?",
-      "weight": 1.558047
+      "weight": 1.094827
     },
     "SNPS": {
-      "articles": 11,
-      "raw_score": -0.397234,
-      "relative": -0.599276,
-      "score": -0.312112,
+      "articles": 10,
+      "raw_score": -0.398861,
+      "relative": -0.595548,
+      "score": -0.306816,
       "top_headline": "What Next For Synopsys Stock After The Drop?",
-      "weight": 1.391951
+      "weight": 0.976975
     },
     "SO": {
       "articles": 10,
       "raw_score": 0.795546,
-      "relative": 0.324796,
+      "relative": 0.323227,
       "score": 0.611959,
       "top_headline": "How Many Shares of Southern Company, WEC Energy or Duke Energy Pay $1,000 a Month in Dividends?",
-      "weight": 0.458851
+      "weight": 0.322431
     },
     "SOFI": {
       "articles": 3,
       "raw_score": 0.202819,
-      "relative": -0.185754,
+      "relative": -0.187323,
       "score": 0.101409,
       "top_headline": "Wall Street Analysts See a 55.62% Upside in SoFi Technologies (SOFI): Can the Stock Really Move This High?",
-      "weight": 0.604572
+      "weight": 0.424828
     },
     "SOUN": {
       "articles": 8,
       "raw_score": -0.108555,
-      "relative": -0.366112,
+      "relative": -0.367681,
       "score": -0.078949,
       "top_headline": "Buy 4 Tech Stocks Under $10 With Solid Growth Potential for 2027",
-      "weight": 1.033241
+      "weight": 0.72605
     },
     "SPG": {
       "articles": 2,
       "raw_score": -0.341551,
-      "relative": -0.423784,
+      "relative": -0.425352,
       "score": -0.13662,
       "top_headline": "Simon Property Group Once Fell More Than 75%, Yet $1,000 From a Decade Ago Is Worth More Than $2,000 With Dividends",
-      "weight": 0.328533
+      "weight": 0.230857
     },
     "SPGI": {
       "articles": 4,
       "raw_score": 0.721503,
-      "relative": 0.125124,
+      "relative": 0.123555,
       "score": 0.412287,
       "top_headline": "S&P Global (SPGI) Stock Could Be 12% Overvalued On Africa Ratings Expansion",
-      "weight": 0.737663
+      "weight": 0.51835
     },
     "SPOT": {
       "articles": 14,
       "raw_score": 0.381056,
-      "relative": 0.026648,
+      "relative": 0.025079,
       "score": 0.313811,
       "top_headline": "Netflix Has Fallen Behind Spotify. Is It Time to Switch Sides?",
-      "weight": 1.30862
+      "weight": 0.919557
     },
     "SRE": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Sempra (SRE) Stock Trades Below Fair Value on Earnings",
-      "weight": 0.102491
+      "weight": 0.07202
     },
     "STE": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Buy 3 Large-Cap Non-Tech Laggards of 2026 Likely to Rebound in 2027",
-      "weight": 0.027249
+      "weight": 0.019147
     },
     "STLD": {
       "articles": 6,
       "raw_score": 0.394303,
-      "relative": -0.024295,
+      "relative": -0.025864,
       "score": 0.262868,
       "top_headline": "Steel Dynamics (STLD) Stock Could Be Undervalued On Its 258% Run",
-      "weight": 0.263756
+      "weight": 0.185339
     },
     "STT": {
       "articles": 4,
       "raw_score": 0.759444,
-      "relative": 0.146805,
+      "relative": 0.145236,
       "score": 0.433968,
       "top_headline": "Is New Asset Mandates Altering The Investment Case For State Street Stock (STT)?",
-      "weight": 0.764214
+      "weight": 0.537007
     },
     "STZ": {
       "articles": 3,
       "raw_score": 0.371193,
-      "relative": -0.101566,
+      "relative": -0.103135,
       "score": 0.185597,
       "top_headline": "Is NCAA Beer Partnership Altering The Investment Case For Constellation Brands (STZ)?",
-      "weight": 0.036523
+      "weight": 0.025664
     },
     "SWK": {
       "articles": 5,
       "raw_score": 0.560931,
-      "relative": 0.063419,
+      "relative": 0.06185,
       "score": 0.350582,
       "top_headline": "Stanley Black And Decker (SWK) Stock Looks Near Fair Value On Cash Flow",
-      "weight": 0.346704
+      "weight": 0.243626
     },
     "SWKS": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Skyworks Solutions Stock: Is SWKS Outperforming the Technology Sector?",
-      "weight": 0.115932
+      "weight": 0.081464
     },
     "SYF": {
       "articles": 4,
       "raw_score": 0.455572,
-      "relative": -0.026836,
+      "relative": -0.028405,
       "score": 0.260327,
       "top_headline": "3 Consumer Finance Stocks to Watch as Credit Risks Rise Ahead of 2027",
-      "weight": 0.061673
+      "weight": 0.043337
     },
     "SYK": {
       "articles": 3,
       "raw_score": -0.238992,
-      "relative": -0.406659,
+      "relative": -0.408228,
       "score": -0.119496,
       "top_headline": "Can SYK Stock Bounce 50% After Its Latest Drop?",
-      "weight": 0.304751
+      "weight": 0.214146
     },
     "SYY": {
       "articles": 4,
       "raw_score": 0.881497,
-      "relative": 0.216549,
+      "relative": 0.21498,
       "score": 0.503713,
       "top_headline": "Sysco\u2019s Restaurant Depot deal could lift earnings by 20%, says Jefferies",
-      "weight": 0.184404
+      "weight": 0.129579
     },
     "T": {
-      "articles": 22,
-      "raw_score": 0.460379,
-      "relative": 0.11797,
-      "score": 0.405134,
+      "articles": 21,
+      "raw_score": 0.46032,
+      "relative": 0.114048,
+      "score": 0.40278,
       "top_headline": "AT&T or Johnson & Johnson: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-      "weight": 2.686075
+      "weight": 1.884651
     },
     "TAP": {
       "articles": 1,
       "raw_score": -1.0,
-      "relative": -0.537163,
+      "relative": -0.538732,
       "score": -0.25,
       "top_headline": "Bear of the Day: Molson Coors (TAP)",
-      "weight": 0.051044
+      "weight": 0.035868
     },
     "TDG": {
       "articles": 3,
       "raw_score": 0.479597,
-      "relative": -0.047364,
+      "relative": -0.048933,
       "score": 0.239799,
       "top_headline": "TransDigm (TDG) Stock Looks About Right After Its 142% Run",
-      "weight": 0.060754
+      "weight": 0.042691
     },
     "TDY": {
       "articles": 3,
       "raw_score": 0.831325,
-      "relative": 0.128499,
+      "relative": 0.126931,
       "score": 0.415663,
       "top_headline": "What Makes Teledyne Technologies (TDY) a Strong Momentum Stock: Buy Now?",
-      "weight": 0.317937
+      "weight": 0.223412
     },
     "TECK": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Should Value Investors Buy Teck Resources (TECK) Stock?",
-      "weight": 0.260763
+      "weight": 0.183236
     },
     "TEL": {
       "articles": 3,
       "raw_score": -0.234755,
-      "relative": -0.40454,
+      "relative": -0.406109,
       "score": -0.117377,
       "top_headline": "Is Heat Shrink Tube Growth Altering The Investment Case For TE Connectivity (TEL)?",
-      "weight": 0.394337
+      "weight": 0.277098
     },
     "TEM": {
       "articles": 2,
       "raw_score": 0.288873,
-      "relative": -0.171614,
+      "relative": -0.173183,
       "score": 0.115549,
       "top_headline": "Tempus AI (TEM) Stock Could Be Undervalued On Its 21% Jump",
-      "weight": 0.198108
+      "weight": 0.139209
     },
     "TER": {
       "articles": 6,
       "raw_score": 0.992201,
-      "relative": 0.374304,
+      "relative": 0.372735,
       "score": 0.661467,
       "top_headline": "Teradyne (TER) Stock May Trade At A Premium On Robotics Profit News",
-      "weight": 0.810084
+      "weight": 0.56924
     },
     "TFC": {
       "articles": 19,
       "raw_score": 0.779605,
-      "relative": 0.386132,
+      "relative": 0.384563,
       "score": 0.673295,
       "top_headline": "Is Wall Street too bullish for 2027?",
-      "weight": 1.83278
+      "weight": 1.28788
     },
     "TGT": {
       "articles": 10,
       "raw_score": 0.717534,
-      "relative": 0.264786,
+      "relative": 0.263217,
       "score": 0.551949,
       "top_headline": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
-      "weight": 1.315067
+      "weight": 0.924087
     },
     "TGTX": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "TG Therapeutics (TGTX) Stock Looks Fully Priced After Its 287% Run",
-      "weight": 0.160126
+      "weight": 0.112519
     },
     "TJX": {
       "articles": 8,
       "raw_score": 0.888438,
-      "relative": 0.358974,
+      "relative": 0.357405,
       "score": 0.646137,
       "top_headline": "Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth",
-      "weight": 1.660794
+      "weight": 1.167027
     },
     "TLN": {
       "articles": 3,
       "raw_score": 0.699082,
-      "relative": 0.062378,
+      "relative": 0.060809,
       "score": 0.349541,
       "top_headline": "CEG vs. TLN: Which Power Stock Has the Edge as Power Demand Rises?",
-      "weight": 0.395698
+      "weight": 0.278054
     },
     "TMO": {
       "articles": 9,
       "raw_score": 0.700109,
-      "relative": 0.237919,
+      "relative": 0.23635,
       "score": 0.525082,
       "top_headline": "Thermo Fisher Scientific (TMO) Stock Fair Value Edges Higher After Bullish Analyst Revisions",
-      "weight": 1.598927
+      "weight": 1.123553
     },
     "TMUS": {
       "articles": 8,
       "raw_score": 0.513496,
-      "relative": 0.086289,
+      "relative": 0.08472,
       "score": 0.373452,
       "top_headline": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
-      "weight": 0.689169
+      "weight": 0.484273
     },
     "TOST": {
       "articles": 3,
       "raw_score": 0.816276,
-      "relative": 0.120975,
+      "relative": 0.119406,
       "score": 0.408138,
       "top_headline": "Toast (TOST) Stock May Be 21% Below Fair Value After Expansion News",
-      "weight": 0.205163
+      "weight": 0.144166
     },
     "TPL": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Texas Pacific Land (TPL) Positions Land, Water, and Energy Assets to Power Texas Data Center Buildout",
-      "weight": 0.005091
+      "weight": 0.003578
     },
     "TPR": {
       "articles": 9,
       "raw_score": 1.0,
-      "relative": 0.462837,
+      "relative": 0.461268,
       "score": 0.75,
       "top_headline": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade",
-      "weight": 1.186962
+      "weight": 0.834069
     },
     "TRGP": {
       "articles": 1,
       "raw_score": 0.243243,
-      "relative": -0.226352,
+      "relative": -0.227921,
       "score": 0.060811,
       "top_headline": "100 Shares of Targa Resources (TRGP) Paid $10 a Quarter. Now They Pay $125",
-      "weight": 0.228237
+      "weight": 0.16038
     },
     "TRMB": {
       "articles": 4,
       "raw_score": 0.795984,
-      "relative": 0.167685,
+      "relative": 0.166116,
       "score": 0.454848,
       "top_headline": "Trimble (TRMB) Soars 7.5%: Is Further Upside Left in the Stock?",
-      "weight": 0.064073
+      "weight": 0.045024
     },
     "TROW": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "T. Rowe Price Group (TROW) Stock Still Looks Below Fair Value Following A 39% Five Year Slide",
-      "weight": 0.031517
+      "weight": 0.022147
     },
     "TRV": {
       "articles": 4,
       "raw_score": 0.98599,
-      "relative": 0.27626,
+      "relative": 0.274691,
       "score": 0.563423,
       "top_headline": "Travelers (TRV) Stock Could Be 48% Undervalued After Cyber Insurance Push",
-      "weight": 0.448075
+      "weight": 0.314859
     },
     "TSCO": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Tractor Supply's Focus on Value, Pet Unit and Loyalty Fuels Growth",
-      "weight": 0.327166
+      "weight": 0.229897
     },
     "TSEM": {
       "articles": 1,
       "raw_score": -0.333333,
-      "relative": -0.370496,
+      "relative": -0.372065,
       "score": -0.083333,
       "top_headline": "Tower Semiconductor (TSEM) Stock Fair Value Edges Lower As Analysts Turn More Cautious",
-      "weight": 0.016605
+      "weight": 0.011668
     },
     "TSLA": {
-      "articles": 81,
-      "raw_score": 0.457231,
-      "relative": 0.153738,
-      "score": 0.440901,
-      "top_headline": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
-      "weight": 5.230245
+      "articles": 86,
+      "raw_score": 0.33474,
+      "relative": 0.034724,
+      "score": 0.323456,
+      "top_headline": "America Got Left Behind on EV Tech",
+      "weight": 6.323382
     },
     "TSM": {
       "articles": 3,
       "raw_score": 0.402514,
-      "relative": -0.085906,
+      "relative": -0.087475,
       "score": 0.201257,
       "top_headline": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
-      "weight": 0.508279
+      "weight": 0.357163
     },
     "TSN": {
       "articles": 4,
       "raw_score": 0.674508,
-      "relative": 0.09827,
+      "relative": 0.096701,
       "score": 0.385433,
       "top_headline": "Tyson Foods (TSN), Why Is Fresh Attention Building Now?",
-      "weight": 0.056171
+      "weight": 0.039471
     },
     "TT": {
       "articles": 3,
       "raw_score": 1.0,
-      "relative": 0.212837,
+      "relative": 0.211268,
       "score": 0.5,
       "top_headline": "Trane Technologies (TT) Stock Could Be Cheap After A $6.8B Deal",
-      "weight": 0.198753
+      "weight": 0.139662
     },
     "TTD": {
       "articles": 2,
       "raw_score": -0.12155,
-      "relative": -0.335783,
+      "relative": -0.337352,
       "score": -0.04862,
       "top_headline": "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
-      "weight": 0.06558
+      "weight": 0.046083
     },
     "TTWO": {
       "articles": 9,
       "raw_score": 0.611177,
-      "relative": 0.171219,
+      "relative": 0.16965,
       "score": 0.458382,
       "top_headline": "Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Making $3.79 Billion on Day One",
-      "weight": 0.801038
+      "weight": 0.562883
     },
     "TWST": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Market Recognizes Twist Bioscience\u2019s (TWST) Key Role in AI Drug and Protein Discovery",
-      "weight": 0.488926
+      "weight": 0.343564
     },
     "TXN": {
       "articles": 16,
       "raw_score": 0.804657,
-      "relative": 0.390442,
+      "relative": 0.388873,
       "score": 0.677606,
       "top_headline": "Texas Instruments (TXN), What Is Behind The Fresh Attention?",
-      "weight": 1.82823
+      "weight": 1.284683
     },
     "TXRH": {
       "articles": 2,
       "raw_score": 0.721641,
-      "relative": 0.001493,
+      "relative": -7.6e-05,
       "score": 0.288657,
       "top_headline": "Cracker Barrel vs. Texas Roadhouse: Which Stock Is a Better Buy?",
-      "weight": 0.176543
+      "weight": 0.124055
     },
     "TXT": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "GE vs. TXT: Which Aerospace & Defense Player Holds More Potential?",
-      "weight": 0.158011
+      "weight": 0.111033
     },
     "TYL": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Tyler Technologies Targets 20% SaaS Growth as Cloud Conversions Accelerate",
-      "weight": 0.019123
+      "weight": 0.013438
     },
     "U": {
-      "articles": 7,
-      "raw_score": 0.973542,
-      "relative": 0.394316,
-      "score": 0.68148,
+      "articles": 8,
+      "raw_score": 0.853767,
+      "relative": 0.332189,
+      "score": 0.620921,
       "top_headline": "Does First GAAP Profit Change The Bull Case For Unity Software (U)?",
-      "weight": 1.205126
+      "weight": 1.907246
     },
     "UAL": {
       "articles": 9,
       "raw_score": 0.582117,
-      "relative": 0.149425,
+      "relative": 0.147856,
       "score": 0.436588,
       "top_headline": "United Airlines (UAL) Just Posted Record Revenue. Can It Outrun Its Fuel Bill?",
-      "weight": 0.36476
+      "weight": 0.256314
     },
     "UBER": {
       "articles": 30,
-      "raw_score": 0.248824,
-      "relative": -0.060959,
-      "score": 0.226204,
-      "top_headline": "Will Uber's Partnership With India's Zoomcar Be a Growth Catalyst?",
-      "weight": 2.539495
+      "raw_score": 0.455463,
+      "relative": 0.125326,
+      "score": 0.414058,
+      "top_headline": "Uber (UBER) Stock Looks Fully Priced On Fresh Robotaxi Expansion News",
+      "weight": 2.44177
     },
     "UCTT": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Ultra Clean Rides on AI Investments, Manufacturing Scale: Time to Buy?",
-      "weight": 0.108995
+      "weight": 0.07659
     },
     "UDR": {
-      "articles": 5,
-      "raw_score": 0.216031,
-      "relative": -0.152144,
-      "score": 0.135019,
-      "top_headline": "A 67-Year-Old With $750,000 in ONEOK, UDR and Lincoln National Collects $2,898 a Month in Dividends. How Safe Is Each Check?",
-      "weight": 0.186863
+      "articles": 6,
+      "raw_score": -0.35987,
+      "relative": -0.528646,
+      "score": -0.239913,
+      "top_headline": "A $1,200,000 Portfolio in UDR, Lincoln National and KeyCorp Pays $54,213 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "weight": 0.249439
     },
     "UHS": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Is Universal Health Services (UHS) Cheap After Its $500 Million Hospital Sale?",
-      "weight": 0.00621
+      "weight": 0.004364
     },
     "ULTA": {
       "articles": 4,
       "raw_score": 1.0,
-      "relative": 0.284265,
+      "relative": 0.282696,
       "score": 0.571429,
       "top_headline": "ULTA vs. EL: Which Beauty Stock Offers Better Growth and Value?",
-      "weight": 0.791009
+      "weight": 0.555836
     },
     "UNH": {
-      "articles": 26,
-      "raw_score": 0.195474,
-      "relative": -0.111911,
-      "score": 0.175252,
+      "articles": 25,
+      "raw_score": 0.196032,
+      "relative": -0.113704,
+      "score": 0.175029,
       "top_headline": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
-      "weight": 1.477824
+      "weight": 1.036567
     },
     "UNP": {
       "articles": 9,
       "raw_score": 0.565441,
-      "relative": 0.136917,
+      "relative": 0.135348,
       "score": 0.42408,
       "top_headline": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
-      "weight": 0.738081
+      "weight": 0.518644
     },
     "UPS": {
-      "articles": 17,
-      "raw_score": 0.838847,
-      "relative": 0.425856,
-      "score": 0.71302,
+      "articles": 18,
+      "raw_score": 0.792054,
+      "relative": 0.390171,
+      "score": 0.678903,
       "top_headline": "UPS (UPS) Stock Could Be Undervalued After Cash Flow Rebound",
-      "weight": 1.658056
+      "weight": 1.491457
     },
     "UPST": {
       "articles": 3,
       "raw_score": 0.054813,
-      "relative": -0.259756,
+      "relative": -0.261325,
       "score": 0.027407,
       "top_headline": "Upstart (UPST) Is Down 64% Even Though Profit Rose",
-      "weight": 0.086815
+      "weight": 0.061004
     },
     "URI": {
       "articles": 7,
       "raw_score": 0.85678,
-      "relative": 0.312583,
+      "relative": 0.311014,
       "score": 0.599746,
       "top_headline": "Does Raised Outlook Change The Bull Case For United Rentals Stock (URI)?",
-      "weight": 0.639035
+      "weight": 0.449045
     },
     "USB": {
-      "articles": 15,
-      "raw_score": 0.649938,
-      "relative": 0.254452,
-      "score": 0.541615,
+      "articles": 16,
+      "raw_score": 0.389505,
+      "relative": 0.039272,
+      "score": 0.328005,
       "top_headline": "U.S. Bancorp or ServisFirst Bancshares: Only One Gets My Dividend Dollars for the Next 10 Years",
-      "weight": 0.936658
+      "weight": 0.781544
     },
     "UTHR": {
       "articles": 1,
       "raw_score": 0.666667,
-      "relative": -0.120496,
+      "relative": -0.122065,
       "score": 0.166667,
       "top_headline": "United Therapeutics (UTHR) Stock Still Looks Like A Bargain On Its 162% Run",
-      "weight": 0.072578
+      "weight": 0.051
     },
     "UUUU": {
       "articles": 4,
       "raw_score": 1.0,
-      "relative": 0.284265,
+      "relative": 0.282696,
       "score": 0.571429,
       "top_headline": "UUUU Secures Monazite Supply: Can It Strengthen Its Rare Earth Business?",
-      "weight": 0.092301
+      "weight": 0.064859
     },
     "V": {
-      "articles": 9,
-      "raw_score": 0.623824,
-      "relative": 0.180705,
-      "score": 0.467868,
-      "top_headline": "A $50 Billion Hedge Fund Holds 10 Stocks, but 65% Is in 3. Visa Is Up 24% Since Sept. 30",
-      "weight": 0.563963
+      "articles": 10,
+      "raw_score": 0.854313,
+      "relative": 0.368432,
+      "score": 0.657164,
+      "top_headline": "Mastercard Just Raised Its Quarterly Dividend to $1 but Visa Is Growing Its Payout Faster",
+      "weight": 1.023259
     },
     "VALE": {
       "articles": 1,
       "raw_score": -1.0,
-      "relative": -0.537163,
+      "relative": -0.538732,
       "score": -0.25,
       "top_headline": "Here's Why VALE S.A. (VALE) Fell More Than Broader Market",
-      "weight": 0.044181
+      "weight": 0.031046
     },
     "VFC": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Is V.F (VFC) Cheap Enough to Match Its Cash Flow?",
-      "weight": 0.013943
+      "weight": 0.009798
     },
     "VICI": {
       "articles": 7,
       "raw_score": 0.116753,
-      "relative": -0.205436,
+      "relative": -0.207005,
       "score": 0.081727,
       "top_headline": "VICI Properties (VICI) Shares Dropped, What Is Behind The Fresh Attention?",
-      "weight": 0.146495
+      "weight": 0.102941
     },
     "VLO": {
       "articles": 5,
       "raw_score": 0.444235,
-      "relative": -0.009516,
+      "relative": -0.011085,
       "score": 0.277647,
       "top_headline": "How Investors Are Reacting To Valero Energy (VLO) EV Driven Fuel Demand Pressure",
-      "weight": 0.590544
+      "weight": 0.414971
     },
     "VLTO": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Should Investors Buy Veralto Stock Following its 40% Jump in 6 Months?",
-      "weight": 0.103265
+      "weight": 0.072563
     },
     "VMC": {
       "articles": 1,
       "raw_score": 0.827957,
-      "relative": -0.080174,
+      "relative": -0.081743,
       "score": 0.206989,
       "top_headline": "Higher Interest Rates Weighed on Vulcan Materials\u2019 (VMC) Performance",
-      "weight": 0.67695
+      "weight": 0.475687
     },
     "VRSK": {
       "articles": 1,
       "raw_score": -0.081081,
-      "relative": -0.307433,
+      "relative": -0.309002,
       "score": -0.02027,
       "top_headline": "Is Verisk Analytics (VRSK) Trading At A Discount To Cash Flow?",
-      "weight": 0.196059
+      "weight": 0.137769
     },
     "VRSN": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "VeriSign Stock: Is VRSN Outperforming the Technology Sector?",
-      "weight": 0.018664
+      "weight": 0.013115
     },
     "VRT": {
       "articles": 4,
       "raw_score": 0.975707,
-      "relative": 0.270384,
+      "relative": 0.268815,
       "score": 0.557547,
       "top_headline": "3 Grid Equipment Stocks to Watch as Power Bottlenecks Persist in 2027",
-      "weight": 0.618418
+      "weight": 0.434557
     },
     "VRTX": {
       "articles": 9,
       "raw_score": 0.46897,
-      "relative": 0.064564,
+      "relative": 0.062995,
       "score": 0.351727,
       "top_headline": "Is Vertex Stock's Next Big Thing Already Here?",
-      "weight": 0.418182
+      "weight": 0.293853
     },
     "VST": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
-      "weight": 0.051515
+      "weight": 0.036199
     },
     "VTRS": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "VTRS Stock Rises After-Hours On FDA Approval For Non-Opioid Pain Relief Drug",
-      "weight": 0.24807
+      "weight": 0.174317
     },
     "VZ": {
       "articles": 20,
-      "raw_score": 0.238525,
-      "relative": -0.07975,
-      "score": 0.207413,
+      "raw_score": 0.222436,
+      "relative": -0.095309,
+      "score": 0.193423,
       "top_headline": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
-      "weight": 2.015784
+      "weight": 1.51404
     },
     "W": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Does Wayfair (W) Have the Potential to Rally 38% as Wall Street Analysts Expect?",
-      "weight": 0.251635
+      "weight": 0.176822
     },
     "WAB": {
-      "articles": 2,
+      "articles": 1,
       "raw_score": 1.0,
-      "relative": 0.112837,
-      "score": 0.4,
+      "relative": -0.038732,
+      "score": 0.25,
       "top_headline": "Wabtec Inks $370 Million Locomotive Deal With Grupo Mexico Transportes",
-      "weight": 0.043842
+      "weight": 0.027805
     },
     "WBD": {
       "articles": 3,
       "raw_score": 0.429226,
-      "relative": -0.07255,
+      "relative": -0.074119,
       "score": 0.214613,
       "top_headline": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback \u2014 Turns Bullish On Broadcom",
-      "weight": 0.605623
+      "weight": 0.425567
     },
     "WDAY": {
       "articles": 5,
       "raw_score": 0.017674,
-      "relative": -0.276117,
+      "relative": -0.277686,
       "score": 0.011046,
       "top_headline": "ServiceNow Hit 52-Week Low This Week After a 15% Crash In a Month. Is the Re-Rating \u201cOverdone\u201d?",
-      "weight": 0.488005
+      "weight": 0.342917
     },
     "WDC": {
-      "articles": 2,
+      "articles": 1,
       "raw_score": 1.0,
-      "relative": 0.112837,
-      "score": 0.4,
+      "relative": -0.038732,
+      "score": 0.25,
       "top_headline": "Western Digital Regains Momentum: With WDC Stock Still Undervalued, Wall Street Sees 65% Rally Ahead",
-      "weight": 0.049372
+      "weight": 0.029576
     },
     "WEC": {
       "articles": 11,
       "raw_score": 0.970871,
-      "relative": 0.475664,
+      "relative": 0.474095,
       "score": 0.762827,
       "top_headline": "How Many Shares of Southern Company, WEC Energy or Duke Energy Pay $1,000 a Month in Dividends?",
-      "weight": 0.580501
+      "weight": 0.407913
     },
     "WELL": {
       "articles": 2,
       "raw_score": -0.092107,
-      "relative": -0.324006,
+      "relative": -0.325575,
       "score": -0.036843,
       "top_headline": "Missed Welltower (WELL)'s Run? Here's What Early Buyers Saw",
-      "weight": 0.490614
+      "weight": 0.344751
     },
     "WFC": {
-      "articles": 54,
-      "raw_score": 0.38224,
-      "relative": 0.074959,
-      "score": 0.362122,
-      "top_headline": "How Many Shares of Bank of America or Wells Fargo Pay $1,000 a Month in Dividends?",
-      "weight": 2.362172
+      "articles": 49,
+      "raw_score": 0.499254,
+      "relative": 0.181719,
+      "score": 0.470451,
+      "top_headline": "Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days",
+      "weight": 2.003879
     },
     "WFRD": {
       "articles": 5,
       "raw_score": 0.775591,
-      "relative": 0.197581,
+      "relative": 0.196012,
       "score": 0.484744,
       "top_headline": "Venezuela Contract Win Might Change The Case For Investing In Weatherford International (WFRD)",
-      "weight": 0.08293
+      "weight": 0.058274
     },
     "WING": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Bear of the Day: Wingstop (WING)",
-      "weight": 0.204176
+      "weight": 0.143473
     },
     "WM": {
       "articles": 6,
       "raw_score": 0.852746,
-      "relative": 0.281334,
+      "relative": 0.279766,
       "score": 0.568498,
       "top_headline": "Why Does Parnassus See Waste Management (WM) as an Increasingly Attractive Buying Opportunity?",
-      "weight": 1.538049
+      "weight": 1.080775
     },
     "WMB": {
       "articles": 4,
       "raw_score": 0.594091,
-      "relative": 0.052317,
+      "relative": 0.050749,
       "score": 0.339481,
       "top_headline": "Williams Companies (WMB) Closes Momentum Midstream Deal, Is The Premium Valuation Already Priced In?",
-      "weight": 1.308218
+      "weight": 0.919274
     },
     "WMT": {
-      "articles": 15,
-      "raw_score": 0.378183,
-      "relative": 0.02799,
-      "score": 0.315153,
-      "top_headline": "WMT vs. MELI: Which Retail Stock Offers Better Growth Prospects?",
-      "weight": 2.016295
+      "articles": 17,
+      "raw_score": 0.415991,
+      "relative": 0.06486,
+      "score": 0.353592,
+      "top_headline": "Walmart\u2019s Price Assumes \u201cMuch Higher Net Margin, 4% or 5% in Five Years,\u201d per Adam Parker. Can It Get There?",
+      "weight": 2.045228
     },
     "WOLF": {
       "articles": 7,
       "raw_score": 1.0,
-      "relative": 0.412837,
+      "relative": 0.411268,
       "score": 0.7,
       "top_headline": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
-      "weight": 0.416682
+      "weight": 0.292799
     },
     "WRB": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "W. R. Berkley (WRB) Stock Could Be Undervalued By 42%",
-      "weight": 0.011412
+      "weight": 0.008019
     },
     "WST": {
       "articles": 1,
       "raw_score": 0.615385,
-      "relative": -0.133317,
+      "relative": -0.134886,
       "score": 0.153846,
       "top_headline": "West Pharmaceutical Services (WST) Could Be 19% Overvalued On Its New Dividend Declaration",
-      "weight": 0.028549
+      "weight": 0.020061
     },
     "WULF": {
       "articles": 7,
       "raw_score": 0.077424,
-      "relative": -0.232966,
+      "relative": -0.234535,
       "score": 0.054197,
       "top_headline": "TeraWulf (WULF) Stock Could Be Overvalued As $5.25B AI Bond Deal Lands",
-      "weight": 0.587302
+      "weight": 0.412693
     },
     "WYNN": {
       "articles": 1,
       "raw_score": -0.090909,
-      "relative": -0.30989,
+      "relative": -0.311459,
       "score": -0.022727,
       "top_headline": "Wynn Resorts Stock: Is WYNN Underperforming the Consumer Discretionary Sector?",
-      "weight": 0.146977
+      "weight": 0.103279
     },
     "XOM": {
-      "articles": 26,
-      "raw_score": 0.732694,
-      "relative": 0.369735,
-      "score": 0.656898,
+      "articles": 24,
+      "raw_score": 0.770511,
+      "relative": 0.396167,
+      "score": 0.684899,
       "top_headline": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion",
-      "weight": 1.692331
+      "weight": 1.328418
     },
     "XYL": {
       "articles": 2,
       "raw_score": -0.41444,
-      "relative": -0.452939,
+      "relative": -0.454508,
       "score": -0.165776,
       "top_headline": "Xylem (XYL) Stock Could Be Undervalued On Its 31% YTD Fall",
-      "weight": 0.039044
+      "weight": 0.027436
     },
     "XYZ": {
-      "articles": 8,
-      "raw_score": 0.285016,
-      "relative": -0.079879,
-      "score": 0.207284,
+      "articles": 6,
+      "raw_score": 0.261019,
+      "relative": -0.11472,
+      "score": 0.174012,
       "top_headline": "Block's Square Expands DOUBLES Partnership Ahead of NYC Debut",
-      "weight": 0.194511
+      "weight": 0.132243
     },
     "YUM": {
       "articles": 1,
       "raw_score": 1.0,
-      "relative": -0.037163,
+      "relative": -0.038732,
       "score": 0.25,
       "top_headline": "Yum! Brands, Inc. (YUM) Reports Strong Earnings Growth Despite Challenges at Taco Bell",
-      "weight": 0.352185
+      "weight": 0.247478
     },
     "ZBH": {
       "articles": 3,
       "raw_score": 0.926398,
-      "relative": 0.176036,
+      "relative": 0.174467,
       "score": 0.463199,
       "top_headline": "Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?",
-      "weight": 0.12585
+      "weight": 0.088434
     },
     "ZBRA": {
       "articles": 2,
       "raw_score": 1.0,
-      "relative": 0.112837,
+      "relative": 0.111268,
       "score": 0.4,
       "top_headline": "Is Zebra Technologies (ZBRA) Stock Reasonable Given Its Cash Flow Outlook?",
-      "weight": 0.187826
+      "weight": 0.131984
     },
     "ZM": {
       "articles": 3,
       "raw_score": 0.866302,
-      "relative": 0.145988,
+      "relative": 0.144419,
       "score": 0.433151,
       "top_headline": "Wall Street Analysts Believe Zoom (ZM) Could Rally 27.89%: Here's is How to Trade",
-      "weight": 0.252527
+      "weight": 0.177449
     },
     "ZS": {
       "articles": 11,
       "raw_score": 0.754099,
-      "relative": 0.305343,
+      "relative": 0.303774,
       "score": 0.592506,
       "top_headline": "Zscaler Is Up 31% in 2026. CrowdStrike\u2019s 129% Gain Now Decides the Rest",
-      "weight": 1.379304
+      "weight": 0.969226
     },
     "ZTS": {
       "articles": 2,
       "raw_score": -0.36215,
-      "relative": -0.432023,
+      "relative": -0.433592,
       "score": -0.14486,
       "top_headline": "Zoetis shares slide 3% amid report of impending EU competition charges",
-      "weight": 0.018091
+      "weight": 0.012712
     }
   },
-  "total_articles": 5556
+  "total_articles": 5475
 }
